@@ -16,4 +16,42 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+const app = z.object({
+  name: z.string(),
+  rank: z.number(),
+  url: z.string().optional(), // only for apps we may link (Lalami)
+  compareUrl: z.string().optional(),
+  platforms: z.string(),
+  price: z.string(),
+  freeTier: z.string(),
+  ads: z.string().optional(),
+  livePitch: z.string(),
+  lessons: z.string(),
+  ai: z.string(),
+  bestFor: z.string(),
+  verdict: z.string(),
+  pros: z.array(z.string()),
+  cons: z.array(z.string()),
+  notFor: z.string().optional(),
+});
+
+const tierlists = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/tier-lists' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string().optional(),
+    h1: z.string(),
+    description: z.string(),
+    intro: z.string(),
+    category: z.string(),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date(),
+    pricesChecked: z.string(),
+    disclosure: z.string().optional(),
+    tiers: z.array(z.object({ tier: z.enum(['S', 'A', 'B', 'C']), label: z.string(), apps: z.array(app) })),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { blog, tierlists };

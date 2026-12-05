@@ -1,0 +1,60 @@
+---
+// Stand-alone layout for appreview.ugurucar.work: no portfolio nav, no personal branding.
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
+import '@fontsource/space-grotesk/500.css';
+import '@fontsource/space-grotesk/700.css';
+import '../styles/global.css';
+import { TL_NAME, TL_ORIGIN, tlHref, tlUrl } from '../lib/tierlist';
+interface Props { title?: string; description: string; image?: string; jsonld?: object[]; }
+const { title, description, image = '/og/tier-list.jpg', jsonld = [] } = Astro.props;
+const fullTitle = title ?? `${TL_NAME}: Ranked Guides to the Best Apps`;
+const canonical = tlUrl(Astro.url.pathname);
+const ogImage = TL_ORIGIN + image;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content={TL_NAME} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+</head>
+<body>
+  <header class="tl-header">
+    <div class="wrap bar">
+      <a href={tlHref('/')} class="brand"><span class="chip">S</span><b>{TL_NAME}</b></a>
+      <nav><a href={tlHref('/')}>All lists</a></nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="tl-footer">
+    <div class="wrap">© {new Date().getFullYear()} {TL_NAME}. Ranked guides to the best apps, updated when prices or features change.</div>
+  </footer>
+</body>
+</html>
+<style>
+  .tl-header { position: sticky; top: 0; z-index: 10; background: rgba(10,10,11,.8); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; height: 58px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-size: 18px; letter-spacing: -0.02em; }
+  .chip { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-weight: 700; background: linear-gradient(135deg, #ff4d4d, #7c4dff); }
+  nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--fg); }
+  .tl-footer { border-top: 1px solid var(--line); margin-top: 96px; padding: 28px 0; color: var(--muted); font-size: 14px; }
+</style>

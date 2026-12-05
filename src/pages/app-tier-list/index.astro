@@ -1,0 +1,51 @@
+---
+import TierBase from '../../layouts/TierBase.astro';
+import { getCollection } from 'astro:content';
+import { TL_NAME, TL_ORIGIN, tlHref } from '../../lib/tierlist';
+const lists = (await getCollection('tierlists', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf());
+const description = 'Ranked S to C tier lists of the best apps in each category, scored on the same criteria with real prices and honest pros and cons.';
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: TL_NAME, url: TL_ORIGIN + '/' },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: TL_NAME, description, url: TL_ORIGIN + '/',
+    hasPart: lists.map((l) => ({ '@type': 'Article', headline: l.data.h1, url: `${TL_ORIGIN}/${l.id}/` })) },
+];
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+<TierBase description={description} jsonld={jsonld}>
+  <section class="wrap top">
+    <p class="eyebrow">App Tier List</p>
+    <h1 class="display">The best apps, <span class="grad-text">ranked S to C.</span></h1>
+    <p class="lead">Each list scores every app on the same criteria: free tier, ads, price, features and how easy it is to start. Prices come from the App Store and are dated on every page.</p>
+  </section>
+  <section class="wrap grid">
+    {lists.map((l) => {
+      const top = l.data.tiers.find((t) => t.tier === 'S')?.apps[0];
+      const count = l.data.tiers.reduce((n, t) => n + t.apps.length, 0);
+      return (
+        <a class="card" href={tlHref(`/${l.id}/`)}>
+          <span class="cat">{l.data.category}</span>
+          <h2>{l.data.title}</h2>
+          <p>{l.data.description}</p>
+          <div class="mini">{l.data.tiers.map((t) => <span class={`t t${t.tier}`}>{t.tier}</span>)}</div>
+          <span class="meta">{count} apps{top && <> · #1 {top.name}</>} · Updated {fmt(l.data.updatedDate)}</span>
+        </a>
+      );
+    })}
+  </section>
+</TierBase>
+<style>
+  .top { padding: 80px 20px 40px; }
+  h1 { font-size: clamp(42px, 7.5vw, 84px); margin: 10px 0 20px; }
+  .lead { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+  .card { display: grid; gap: 10px; padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); text-decoration: none; transition: border-color .2s, transform .2s; }
+  .card:hover { border-color: #3f3f46; transform: translateY(-2px); }
+  .cat { font-size: 12px; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+  .card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+  .card p { color: #c8c8ce; margin: 0; font-size: 15px; }
+  .mini { display: flex; gap: 6px; }
+  .t { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; font-weight: 700; font-size: 14px; color: #0a0a0b; }
+  .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
+  .meta { color: var(--muted); font-size: 13px; }
+</style>
