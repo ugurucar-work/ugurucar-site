@@ -2,7 +2,7 @@
 import TierBase from '../../../layouts/TierBase.astro';
 import ListCard from '../../../components/tl/ListCard.astro';
 import { getCollection } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref, catSlug } from '../../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug, CATS } from '../../../lib/tierlist';
 export async function getStaticPaths() {
   const lists = await getCollection('tierlists', ({ data }) => !data.draft);
   const cats = [...new Set(lists.map((l) => l.data.category))];
@@ -10,21 +10,30 @@ export async function getStaticPaths() {
 }
 const { name, lists } = Astro.props;
 const url = `${TL_ORIGIN}/category/${catSlug(name)}/`;
-const description = `Ranked tier lists of the best ${name.toLowerCase()} apps: real prices, honest pros and cons, updated as apps change.`;
+const info = CATS[name];
+const description = info?.intro ?? `Ranked tier lists of the best ${name.toLowerCase()} apps: real prices, honest pros and cons, updated as apps change.`;
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${name} app tier lists`, url, description },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: TL_NAME, item: TL_ORIGIN + '/' },
     { '@type': 'ListItem', position: 2, name, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: lists.map((l, i) => ({ '@type': 'ListItem', position: i + 1, url: `${TL_ORIGIN}/${l.id}/`, name: l.data.title })) },
+  ...(info?.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: info.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
 ];
 ---
-<TierBase title={`Best ${name} Apps: Tier Lists | ${TL_NAME}`} description={description} jsonld={jsonld}>
+<TierBase title={`Best ${name} Apps 2026: ${lists.length} Tier Lists`} description={description} jsonld={jsonld}>
   <section class="wrap top">
     <nav class="crumbs"><a href={tlHref('/')}>{TL_NAME}</a> / {name}</nav>
     <h1 class="display">{name}</h1>
     <p class="lead">{description}</p>
   </section>
   <section class="wrap grid">{lists.map((l) => <ListCard list={l} />)}</section>
+  {info?.faq.length ? (
+    <section class="wrap faq">
+      <h2>Questions</h2>
+      {info.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}
+    </section>
+  ) : null}
 </TierBase>
 <style>
   .top { padding: 56px 20px 32px; }
@@ -32,4 +41,5 @@ const jsonld = [
   h1 { font-size: clamp(40px, 7vw, 76px); margin: 12px 0 12px; }
   .lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px 28px; }
+  .faq { max-width: 760px; margin-top: 56px; } .faq h2 { font-size: 26px; } .qa { border-top: 1px solid var(--line); padding: 10px 0; } .qa h3 { font-size: 18px; margin: 6px 0; } .qa p { margin: 0; color: var(--fg-2); }
 </style>

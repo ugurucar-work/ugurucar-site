@@ -2,13 +2,14 @@
 import TierBase from '../../layouts/TierBase.astro';
 import ListCard from '../../components/tl/ListCard.astro';
 import { getCollection } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref, catSlug, topApp } from '../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug, topApp, catOrder, CATS } from '../../lib/tierlist';
 const lists = (await getCollection('tierlists', ({ data }) => !data.draft))
   .sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf() || Number(b.data.featured) - Number(a.data.featured));
 const lead = lists.find((l) => l.data.featured) ?? lists[0];
 const rest = lists.filter((l) => l !== lead);
 const side = rest.slice(0, 4);
-const cats = [...new Set(lists.map((l) => l.data.category))];
+const cats = [...new Set(lists.map((l) => l.data.category))].sort((a, b) => catOrder(a) - catOrder(b));
+const musicCount = lists.filter((l) => CATS[l.data.category]?.music).length;
 const description = 'Ranked S to C tier lists of the best apps in every category: real App Store prices, honest pros and cons, and one set of criteria per list. Updated as apps change.';
 const today = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 const jsonld = [
@@ -22,7 +23,7 @@ const jsonld = [
     <div class="mast">
       <span>{today}</span>
       <h1 class="display">The App Tier List</h1>
-      <span>{lists.length} ranked guides · {cats.length} {cats.length === 1 ? 'category' : 'categories'}</span>
+      <span>{lists.length} ranked guides · {musicCount} on music · {cats.length} categories</span>
     </div>
     <nav class="cats" aria-label="Categories">
       <a href={tlHref('/')} class="on">Latest</a>
@@ -48,7 +49,8 @@ const jsonld = [
       const inCat = lists.filter((l) => l.data.category === c);
       return (
         <section class="catsec">
-          <div class="sechead"><h2 class="sec">{c}</h2><a href={tlHref(`/category/${catSlug(c)}/`)}>All {c} lists →</a></div>
+          <div class="sechead"><h2 class="sec">{CATS[c]?.music ? 'Music · ' : ''}{c}</h2><a href={tlHref(`/category/${catSlug(c)}/`)}>All {c} lists →</a></div>
+          {CATS[c] && <p class="cintro">{CATS[c].intro}</p>}
           <div class="grid">{inCat.map((l) => <ListCard list={l} />)}</div>
         </section>
       );
@@ -81,4 +83,5 @@ const jsonld = [
   .sechead a { font-size: 14px; color: var(--muted); text-decoration: none; } .sechead a:hover { color: var(--fg); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px 28px; }
   .how { padding: 32px 0 0; max-width: 760px; } .how p { color: var(--fg-2); margin: 0; }
+  .cintro { color: var(--fg-2); margin: -4px 0 20px; max-width: 760px; font-size: 15px; }
 </style>
