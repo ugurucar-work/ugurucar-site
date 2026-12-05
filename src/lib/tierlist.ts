@@ -44,7 +44,10 @@ export const CATS: Record<string, { music?: boolean; related?: string[]; intro: 
     faq: [{ q: 'Which music tool should a beginner get first?', a: 'A metronome and an ear training app. Both are cheap or free and help every instrument, voice included.' }] },
   'Music Production': { music: true, related: ['Singing', 'Karaoke'], intro: 'Apps for recording vocals, making beats, DJing and producing music on iPhone and iPad. Ranked on features, sound library, export and price.',
     faq: [{ q: 'Can you make music on an iPhone?', a: 'Yes. Several apps record multitrack, add effects and export finished songs. Headphones and an external mic help a lot.' }] },
+  'Music Listening': { related: ['Music Tools', 'Karaoke'], intro: 'Music streaming and player apps. Ranked on catalog, what the free plan allows, ads, offline listening and price.',
+    faq: [{ q: 'What is the best free music app?', a: 'Free plans differ on ads, skips and offline play. See the free music apps list for what each one allows without paying.' }] },
   Education: { intro: 'Learning apps outside music, starting with languages. Ranked on what you learn for free, structure and price.', faq: [] },
-  'Health & Wellness': { intro: 'Meditation and wellbeing apps. Ranked on free library, ads, price and how easy it is to build a habit.', faq: [] },
+  'Health & Wellness': { intro: 'Meditation, sleep and home workout apps. Ranked on free content, ads, price and how easy it is to build a habit.', faq: [] },
+  Productivity: { intro: 'Apps that help you build habits and get things done. Ranked on core features, widgets, free tier and price.', faq: [] },
 };
 export const catOrder = (c: string) => { const i = Object.keys(CATS).indexOf(c); return i < 0 ? 99 : i; };
