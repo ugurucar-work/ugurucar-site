@@ -3,12 +3,9 @@ title: Best Ear Training Apps 2026
 seoTitle: 'Best Ear Training Apps 2026: Free and Paid, Ranked'
 h1: Best Ear Training Apps 2026 for Intervals, Chords and Melody
 description: 7 ear training apps ranked on free tier, price, exercises and beginner value. US App Store prices checked December 5, 2026.
-intro: 'Ear training apps are cheap compared with most music apps. Several cost nothing, and the paid ones mostly charge a one-time fee under $20. The real differences are how many exercise types you get and whether you answer by tapping a label or by playing and singing.
+intro: 'The best ear trainer on this page costs nothing. Most of the rest charge a one-time fee under $20, so price barely matters here. What does: how many exercise types you get, and whether you answer by tapping a label or by playing and singing.
 
-
-  **Short version:** Earpeggio is the best pick for most people: 13 exercise types, free, no ads. Functional Ear Trainer is the best for hearing notes in a key, and Complete Ear Trainer is the best structured course.
-
-  '
+  Earpeggio is the pick for most people, with 13 exercise types, no price and no ads. Functional Ear Trainer is better at hearing notes inside a key, and Complete Ear Trainer is the one with a real course structure.'
 category: Music Tools
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
@@ -17,7 +14,7 @@ keyLabel: Exercises
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Start here
   apps:
   - name: Earpeggio
     appId: 884775105
@@ -27,7 +24,7 @@ tiers:
     ads: None mentioned on its listing
     key: '13 exercise types: intervals, chords, progressions, scales, melody, rhythm'
     bestFor: Anyone who wants full ear training without paying
-    verdict: Earpeggio covers intervals, chords, inversions, progressions, cadences, scales, melodic dictation and rhythm, and you can set every exercise's range and tempo. The listing says it is free with no ads, and the App Store shows no in-app purchases. It has the most ratings of any ear trainer here.
+    verdict: Earpeggio covers intervals, chords, inversions, progressions, cadences, scales, melodic dictation and rhythm, and you can set every exercise's range and tempo. The listing says it is free with no ads, and the App Store shows no in-app purchases. It also has more ratings than any other ear trainer here.
     pros:
     - Free, no ads, no in-app purchases listed
     - 4.9 rating from about 9.8K US reviews
@@ -43,7 +40,7 @@ tiers:
       value: None listed
     rank: 1
 - tier: A
-  label: Great picks
+  label: Worth the download
   apps:
   - name: Functional Ear Trainer
     appId: 1088761926
@@ -115,7 +112,7 @@ tiers:
       value: Crazy Ootka Software AB
     rank: 4
 - tier: B
-  label: Good with trade-offs
+  label: Deep, with a cost
   apps:
   - name: EarMaster
     appId: 1105030163
@@ -165,7 +162,7 @@ tiers:
       value: 3 days
     rank: 6
 - tier: C
-  label: Niche or limited
+  label: Specialist tools
   apps:
   - name: Tenuto
     appId: 459313476
@@ -191,17 +188,17 @@ tiers:
     rank: 7
 faq:
 - q: What is the best free ear training app?
-  a: Earpeggio. It is free with no ads and no in-app purchases listed, covers 13 exercise types and holds a 4.9 rating from about 9.8K US reviews.
+  a: Earpeggio. It is free with no ads, lists no in-app purchases and covers 13 exercise types, with a 4.9 rating from about 9.8K US reviews.
 - q: Can you train your ear with an app?
-  a: Yes, for relative pitch. Apps drill intervals, chords and melodies until you recognize them. Most methods ask for 10 to 15 minutes a day.
+  a: Yes, for relative pitch. Apps drill intervals, chords and melodies until you recognize them, usually in 10 to 15 minutes a day.
 - q: How long does ear training take?
-  a: Functional Ear Trainer's listing asks for 10 minutes a day. Most learners notice easier interval recognition after a few weeks of daily practice; full dictation takes much longer.
+  a: A few weeks of daily practice makes intervals easier to spot; full dictation takes much longer. Functional Ear Trainer's listing asks for 10 minutes a day.
 - q: Can an app teach perfect pitch?
   a: The apps here train relative pitch, which is what most musicians use. None of them promises perfect pitch.
 - q: Which ear training app is best for singers?
   a: EarMaster, because it grades sight-singing through the mic and has a $14.99 Vocal Trainer bundle. Perfect Ear also includes singing exercises.
 - q: Are ear training apps worth paying for?
-  a: Usually only a little. The paid apps here cost $4.99 to $19.99 one-time, except EarMaster's bundles and GoodEar's optional subscription.
+  a: Often yes, because the bill is small. The paid apps here cost $4.99 to $19.99 one-time, except EarMaster's bundles and GoodEar's optional subscription.
 - q: What is the best ear training app for guitar players?
   a: Functional Ear Trainer, because it builds the scale-degree hearing used to play melodies by ear. Pair it with Earpeggio for chords.
 ---

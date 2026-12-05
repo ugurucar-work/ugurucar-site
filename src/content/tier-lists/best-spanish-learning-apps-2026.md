@@ -6,7 +6,7 @@ description: Eight Spanish learning apps ranked on speaking practice, free tier,
 intro: 'Spanish has more apps than any other language, and they teach very different things. Some drill words, some train your ear, some make you talk. This list ranks eight iPhone apps on speaking practice first, then price, free tier and ease for beginners.
 
 
-  **Short version:** Speak is the top pick for speaking, because its whole lesson plan is AI conversation, though it is paid. Duolingo is the best free start, and Pimsleur is the best pick if you want audio lessons and can pay.
+  Want to talk? Speak is built entirely around AI conversation, but it is paid. Want to spend nothing? Language Transfer is free with no ads and Duolingo is the easy habit-builder. Want audio for the commute? Pimsleur, if you can pay.
 
   '
 category: Education
@@ -17,17 +17,17 @@ keyLabel: Speaking practice
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Best for speaking
   apps:
   - name: Speak
     appId: 1286609883
     platforms: iPhone, iPad, Apple Vision
-    price: Annual Premium $83.99 listed (likely yearly); Annual Premium Plus $119.99 to $164.99 listed
+    price: Annual Premium $83.99 listed; Annual Premium Plus $119.99 to $164.99 listed
     freeTier: Not stated on the listing. Membership is monthly or annual and auto-renews.
     ads: Not stated
     key: AI conversations with pronunciation feedback
     bestFor: Beginners who want to speak from day one
-    verdict: Built around talking. The listing describes AI lessons, simulated real-life conversations and feedback on pronunciation, intonation and fluency. It is the only app here designed around speaking first. The listing does not name Spanish on the page we read, so check your course.
+    verdict: 'Everything is built around talking: AI lessons, simulated real-life conversations, and feedback on pronunciation, intonation and fluency. No other app here puts speaking first. Apple''s page never names Spanish, so confirm your course before paying.'
     pros:
     - Speaking is the core, not an add-on
     - Feedback on pronunciation and fluency
@@ -44,17 +44,17 @@ tiers:
       value: Speakeasy Labs, Inc.
     rank: 1
 - tier: A
-  label: Great picks
+  label: Free or by ear
   apps:
   - name: Duolingo
     appId: 570060128
     platforms: iPhone, iPad, Apple Vision
-    price: Super Duolingo plans listed from $79.99 to $119.99 (likely yearly)
+    price: Super Duolingo plans listed from $79.99 to $119.99
     freeTier: Free app with short lessons. Super removes ads, with a 14-day free trial.
     ads: Yes, in the free version
     key: Short spoken exercises, free
     bestFor: Free daily Spanish habit
-    verdict: The easiest way to start for free. Speaking practice is limited to short exercises, so it will not make you conversational alone.
+    verdict: The easiest free start there is. Speaking practice stays at short exercises, so it will not make you conversational by itself.
     pros:
     - Real free tier
     - Very easy to start
@@ -78,7 +78,7 @@ tiers:
     ads: None mentioned on its listing
     key: 30-minute audio lessons, speak out loud
     bestFor: Commuters who learn by ear
-    verdict: Roughly 30-minute daily audio lessons built on speaking and pronunciation. Hands-free and offline modes suit driving or walking. It costs more per year than most apps here.
+    verdict: About 30 minutes of audio a day, all speaking and pronunciation. Hands-free and offline modes suit driving or walking. A year costs more than most apps here.
     pros:
     - Speaking and pronunciation focus
     - Offline and hands-free modes
@@ -102,7 +102,7 @@ tiers:
     ads: None mentioned on its listing
     key: Free audio course, answer out loud
     bestFor: Learning Spanish structure for $0
-    verdict: The best free Spanish resource here. It is audio only, with no streaks. Lesson count for Spanish is Not stated on the page we read.
+    verdict: The best free Spanish resource on the list. Audio only, no streaks, no points. The lesson count for Spanish isn't stated.
     pros:
     - Free, no ads, no account
     - Offline downloads
@@ -118,7 +118,7 @@ tiers:
       value: Mihalis Eleftheriou
     rank: 4
 - tier: B
-  label: Solid, narrower
+  label: Good, but narrower
   apps:
   - name: Babbel
     appId: 829587759
@@ -128,7 +128,7 @@ tiers:
     ads: Not stated
     key: Speaking and listening lessons
     bestFor: A structured paid course
-    verdict: Separate Mexican Spanish and Spanish plans are listed. Lessons focus on speaking, listening and grammar in context. Full courses are paid only.
+    verdict: Mexican Spanish and Spanish are sold as separate plans. Lessons mix speaking, listening and grammar in context, and full courses are paid only.
     pros:
     - Spanish plans by region
     - Grammar in context
@@ -152,7 +152,7 @@ tiers:
     ads: Yes, in the free version
     key: Pronunciation videos, no live speaking
     bestFor: Looking up words and verbs
-    verdict: The cheapest yearly price on this list at $59.99. It is a reference tool with lessons added. It will not make you speak.
+    verdict: At $59.99 a year it is the cheapest on the list. Think of it as a reference tool with lessons attached; it will not make you speak.
     pros:
     - $59.99 per year
     - Free conjugation and dictionary
@@ -175,7 +175,7 @@ tiers:
     ads: Yes, in the free version
     key: Native-speaker feedback on your answers
     bestFor: Feedback from real speakers
-    verdict: Mixes lessons with feedback from native speakers. Spanish is among up to 14 languages. The pricing list is long and hard to read.
+    verdict: Lessons plus feedback from native speakers, for Spanish and up to 13 other languages. The price list is long and hard to read.
     pros:
     - Native-speaker feedback
     - Free features available
@@ -191,7 +191,7 @@ tiers:
       value: Busuu Limited
     rank: 7
 - tier: C
-  label: Narrow tool
+  label: Second app only
   apps:
   - name: ConjuGato
     appId: 1388189747
@@ -201,7 +201,7 @@ tiers:
     ads: None mentioned on its listing
     key: Say the verb form, then tap to check
     bestFor: Learning verb conjugations
-    verdict: A focused spaced-repetition drill for Spanish verbs. Great second app. It cannot be your only one.
+    verdict: A spaced-repetition drill for Spanish verbs and nothing else. It makes a great second app and a poor only one.
     pros:
     - No ads, works offline
     - $14.99 Pro upgrade
@@ -221,17 +221,17 @@ faq:
 - q: What is the best app to learn Spanish?
   a: For speaking, Speak. For free, Duolingo or Language Transfer. For audio lessons, Pimsleur.
 - q: What is the best free app to learn Spanish?
-  a: Language Transfer is fully free with no ads, per its developer. Duolingo is free with ads and a 14-day trial of Super.
+  a: Language Transfer, which its developer says is fully free with no ads. Duolingo is free too, with ads and a 14-day trial of Super.
 - q: Which Spanish app is cheapest per year?
-  a: SpanishDictionary.com lists Premium Annual at $59.99. Language Transfer is free.
+  a: SpanishDictionary.com, at $59.99 for Premium Annual. Language Transfer costs nothing.
 - q: How much does Pimsleur cost?
-  a: The App Store lists All Access Annual at $131.99 and $164.99. Spanish Premium is listed at $19.99 with no period given.
+  a: All Access Annual is listed at $131.99 and $164.99. Spanish Premium is $19.99, with no period given.
 - q: Is Babbel good for Spanish?
-  a: Its listing shows Mexican Spanish and Spanish plans with a focus on speaking and listening. A Mexican Spanish 1-year plan is listed at $89.99.
+  a: It looks good, with speaking and listening in both Mexican Spanish and Spanish plans. The Mexican Spanish 1-year plan is $89.99.
 - q: Which Spanish app is best for verbs?
-  a: ConjuGato. The free version has 250 verbs and Pro costs $14.99.
+  a: 'ConjuGato: 250 verbs free, and Pro is $14.99.'
 - q: Can I learn Spanish from an app alone?
-  a: You can reach basics. Add conversation with real people if you want to speak well.
+  a: Only up to the basics. To speak well, add conversation with real people.
 ---
 
 ## How we ranked them

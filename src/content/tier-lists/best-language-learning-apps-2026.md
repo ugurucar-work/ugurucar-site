@@ -6,7 +6,7 @@ description: Eight language learning apps ranked on free tier, ads, yearly price
 intro: 'Most language apps are free to download. Very few are free to use. The gap between Duolingo''s free tier and a $165-a-year Pimsleur plan is huge, so we ranked eight popular iOS apps on what you actually get, what it costs per year, and who it suits.
 
 
-  **Short version:** Duolingo is the S pick because every course is free and its paid plan is optional. Busuu is the best value if you will pay, and Speak is the pick if speaking out loud is your main goal.
+  If you will not pay, the answer is Duolingo: every course is free. If you will pay, Busuu gives the most for the money, and Speak is the one to buy when you mostly want to talk out loud.
 
   '
 category: Education
@@ -17,17 +17,17 @@ keyLabel: Languages
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Free for everyone
   apps:
   - name: Duolingo
     appId: 570060128
     platforms: iPhone, iPad, Android, Web
-    price: $83.99 Super Duolingo plan listed (likely yearly)
+    price: $83.99 Super Duolingo plan listed
     freeTier: Every course is free, per the App Store listing
     ads: Yes, in the free version
     key: 40+
     bestFor: Beginners who want a free daily habit
-    verdict: 'No other app gives away this much. All 40+ courses are free, and the streaks and leagues keep people coming back. The catch is depth: short game-style lessons build vocabulary faster than real conversation skills. Pay only if the ads and the energy limit bother you.'
+    verdict: 'All 40+ courses cost nothing, and streaks and leagues bring people back every day. Depth is the trade: short game-style lessons build vocabulary faster than conversation skills. Pay only if the ads and the energy limit annoy you.'
     pros:
     - Every course is free
     - 40+ languages
@@ -46,7 +46,7 @@ tiers:
       value: Chess and math courses in the same app
     rank: 1
 - tier: A
-  label: Great picks
+  label: Worth paying for
   apps:
   - name: Busuu
     appId: 379968583
@@ -56,7 +56,7 @@ tiers:
     ads: Not stated
     key: '14'
     bestFor: Learners who want feedback from native speakers
-    verdict: Busuu pairs structured lessons with corrections from its community of native speakers. That feedback loop is rare at this price. The course list is short, and the store page shows many overlapping plans, so check which one you are buying.
+    verdict: Structured lessons, plus corrections from native speakers in its community, which is rare at this price. Only 14 languages, and the store page shows many overlapping plans, so check which one you are buying.
     pros:
     - Native speakers correct your writing and speaking
     - Official certificates on paid plans
@@ -80,7 +80,7 @@ tiers:
     ads: None mentioned on its listing
     key: '14'
     bestFor: Adults who want grammar and real-life dialogs
-    verdict: Babbel builds each course for your native language, so lessons explain grammar the way an English speaker needs it. It feels more like a class than a game. You get one free lesson, then you pay.
+    verdict: Each course is built for your native language, so grammar is explained the way an English speaker needs it. It feels like a class, not a game. One lesson is free, then you pay.
     pros:
     - Courses tailored to your native language
     - Clear grammar explanations
@@ -104,7 +104,7 @@ tiers:
     ads: None mentioned on its listing
     key: '6'
     bestFor: Speaking out loud from day one
-    verdict: Speak is built around talking. Its AI tutor listens and gives feedback in real time, which most apps skip. The language list is short, and Premium Plus costs more than most rivals.
+    verdict: Everything here is built around talking. The AI tutor listens and answers in real time, which most apps skip. The language list is short, and Premium Plus costs more than most rivals.
     pros:
     - AI tutor gives spoken feedback
     - 'Highest rating on this list: 4.8'
@@ -121,7 +121,7 @@ tiers:
       value: $17.99 to $21.99
     rank: 4
 - tier: B
-  label: Good for some
+  label: For one kind of learner
   apps:
   - name: Pimsleur
     appId: 1405735469
@@ -131,7 +131,7 @@ tiers:
     ads: None mentioned on its listing
     key: '51'
     bestFor: Commuters who learn best by listening
-    verdict: Pimsleur's 30-minute audio lessons work in the car with no screen. The method trains pronunciation and recall well. It is the priciest app here, and it teaches little reading or grammar.
+    verdict: Thirty-minute audio lessons you can do in the car with no screen. Pronunciation and recall improve well. It is the priciest app here and teaches little reading or grammar.
     pros:
     - Hands-free mode for driving
     - 51 languages
@@ -155,7 +155,7 @@ tiers:
     ads: Not stated
     key: '139'
     bestFor: Vocabulary with native speaker video clips
-    verdict: Memrise covers the most languages here and uses short videos of locals. The annual plan is cheap. Grammar teaching is light, so it works best next to another course.
+    verdict: The most languages on the list, taught with short videos of locals, at a cheap annual price. Grammar is light, so it works best beside another course.
     pros:
     - 139 languages listed
     - Native speaker videos
@@ -179,7 +179,7 @@ tiers:
     ads: Not stated
     key: '41'
     bestFor: A cheap all-languages plan
-    verdict: Mondly gives 41 languages for $74.90 a year, one of the lowest all-access prices here. It has a chatbot and voice recognition. Lessons are short and shallow, so progress past basics is slow.
+    verdict: 41 languages for $74.90 a year is one of the lowest all-access prices here, and it adds a chatbot and voice recognition. The lessons are short and shallow, so progress slows after the basics.
     pros:
     - 41 languages for one price
     - Chatbot and voice recognition
@@ -194,7 +194,7 @@ tiers:
       value: $15.90
     rank: 7
 - tier: C
-  label: Skip unless
+  label: Skip unless you love immersion
   apps:
   - name: Rosetta Stone
     appId: 435588892
@@ -204,7 +204,7 @@ tiers:
     ads: None mentioned on its listing
     key: Not stated
     bestFor: Immersion learners who dislike translation
-    verdict: Rosetta Stone teaches with pictures and no translation. Some people love that. Most beginners get stuck without grammar notes, and the price matches the top apps without the free value.
+    verdict: It teaches with pictures and no translation, which some people love. Most beginners get stuck without grammar notes, and the price matches the top apps with none of their free value.
     pros:
     - Pure immersion method
     - Unlimited languages plan at $109.99
@@ -221,19 +221,19 @@ tiers:
     rank: 8
 faq:
 - q: What is the best free language learning app?
-  a: Duolingo. Every course is free, with ads and an energy limit. No other app on this list gives full courses away.
+  a: Duolingo. Every course is free, with ads and an energy limit, and no other app here gives full courses away.
 - q: Is Duolingo enough to become fluent?
-  a: Not on its own. It builds vocabulary and habit. Add speaking practice, such as Speak or a tutor, to hold real conversations.
+  a: Not on its own. It builds vocabulary and a daily habit, so add speaking practice (Speak, or a tutor) for real conversations.
 - q: Babbel or Duolingo?
-  a: Duolingo if you want free. Babbel ($89.99 a year for one language) if you want grammar explained and dialogs built for English speakers.
+  a: Duolingo if you want free. Babbel, at $89.99 a year for one language, if you want grammar explained and dialogs built for English speakers.
 - q: Which language app is best for speaking?
-  a: Speak, for its AI tutor with spoken feedback, or Pimsleur, for audio lessons. Speak covers 6 languages, Pimsleur 51.
+  a: Speak, for its AI tutor, or Pimsleur, for audio lessons. Speak covers 6 languages and Pimsleur 51.
 - q: What is the cheapest paid language app?
-  a: Memrise at $61.99 a year, then Mondly at $74.90 and Busuu at $79.99, based on US App Store listings on December 5, 2026.
+  a: Memrise at $61.99 a year, then Mondly at $74.90 and Busuu at $79.99 (US App Store, December 5, 2026).
 - q: Which app has the most languages?
-  a: Memrise, with 139 listed. Pimsleur has 51, Mondly 41 and Duolingo 40+.
+  a: Memrise, with 139 listed. Pimsleur has 51, Mondly 41, Duolingo 40+.
 - q: Is Rosetta Stone worth it in 2026?
-  a: For most beginners, no. It costs over $100 a year and skips translations. Babbel or Busuu explain more for less.
+  a: Not for most beginners. It costs over $100 a year and skips translations, while Babbel or Busuu explain more for less.
 ---
 
 ## How we ranked them

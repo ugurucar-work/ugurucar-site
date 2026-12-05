@@ -6,7 +6,7 @@ description: Eight music theory apps for iPhone ranked on free tier, ads, price 
 intro: 'Music theory apps fall into two camps. Some teach you with lessons. Others drill you with exercises. A few try both. The right one depends on whether you are starting from zero or already know the basics and want speed.
 
 
-  **Short version:** Waay is our top pick for beginners because it teaches with short video lessons and lets you start free. Tenuto is the best cheap drill app at $4.99 once. Earpeggio is the best free pick for ear training, with no ads and no purchases listed.
+  Pick by what you need today. Waay teaches from zero and the first seven lessons are free. Tenuto drills you for $4.99, once. Earpeggio trains your ears at no cost and lists no ads.
 
   '
 category: Music Tools
@@ -17,7 +17,7 @@ keyLabel: Topics
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Learn from zero
   apps:
   - name: 'Waay: Learn music theory'
     appId: 974357313
@@ -27,7 +27,7 @@ tiers:
     ads: Not stated (privacy label says data not collected)
     key: Notes, intervals, keys, scales, chords, progressions, circle of fifths
     bestFor: Complete beginners who want to be taught, not just quizzed.
-    verdict: Waay is the only app here built as a course from zero. It pairs short video lessons with exercises, covering the 12 notes, intervals, keys, scale building, chords and progressions. The first seven lessons are free, which is enough to know if it clicks. A 4.9 rating from 1,400 ratings backs it up. The $59.99 yearly price is the sting.
+    verdict: The only app here built as a course from zero. Short video lessons come with exercises on the 12 notes, intervals, keys, scales, chords and progressions. Seven free lessons are enough to tell whether it clicks, and the 4.9 rating from 1,400 ratings says it usually does. The $59.99 yearly price is the sting.
     pros:
     - Video lessons plus exercises in one course
     - First seven videos and exercises are free
@@ -49,7 +49,7 @@ tiers:
       value: $2.99 add-on
     rank: 1
 - tier: A
-  label: Excellent value
+  label: Cheap and good
   apps:
   - name: Tenuto
     appId: 459313476
@@ -59,7 +59,7 @@ tiers:
     ads: Not stated
     key: '24 exercises, 6 calculators: notes, key signatures, intervals, scales, chords'
     bestFor: Students who already have a teacher or a book and want drills.
-    verdict: Tenuto is a pure practice tool. It has 24 exercises on note reading, key signatures, intervals, scales and chords, plus six calculators including twelve-tone matrices. The developer says plainly it has no lessons. For $4.99 once, with no subscription and no purchases, it is hard to beat for drilling.
+    verdict: 'Pure practice, and the developer says so: no lessons. You get 24 exercises on note reading, key signatures, intervals, scales and chords, plus six calculators including twelve-tone matrices. At $4.99 once, with no subscription, nothing here drills for less.'
     pros:
     - One payment, no in-app purchases listed
     - Keyboard, fretboard and ear training exercises
@@ -87,7 +87,7 @@ tiers:
     ads: Not stated
     key: '39 lessons: staff, rhythm, scales, intervals, triads, sevenths, cadences, Roman numerals'
     bestFor: Readers who like text lessons with diagrams and want to pay once.
-    verdict: This is the lesson companion to Tenuto, from the same developer. It lists 39 lessons that run from clefs and note values through seventh chords, cadences and Roman numeral analysis. It costs $2.99 once. Pair it with Tenuto and you cover lessons and drills for $7.98 total. It has only 127 ratings, so the signal is thin.
+    verdict: The lesson half of Tenuto, from the same developer. 39 lessons go from clefs and note values to seventh chords, cadences and Roman numeral analysis, for $2.99 once. Buy both and lessons plus drills come to $7.98. Only 127 ratings, so treat the score loosely.
     pros:
     - 39 lessons for a one-time $2.99
     - Goes as far as Roman numeral analysis and cadences
@@ -115,7 +115,7 @@ tiers:
     ads: None (the description says free, no ads)
     key: '13 exercises: intervals, chords, scales, melody dictation, rhythm'
     bestFor: Anyone who wants to train their ears for free.
-    verdict: 'Earpeggio is the best free app in this list, with a caveat: it trains your ears and does not teach written theory. Thirteen exercises cover interval, chord, scale and rhythm recognition, and melodic dictation. The listing says free with no ads, and the rating is 4.9 from 9,800 ratings. Reviewers mention login and invite prompts.'
+    verdict: 'The best free app on the list, as long as ears are what you want to train, because it teaches no written theory. Thirteen exercises cover interval, chord, scale and rhythm recognition plus melodic dictation, rated 4.9 from 9,800 ratings. Reviewers mention login and invite prompts.'
     pros:
     - Free with no ads, per the listing
     - 13 exercises including melodic dictation
@@ -137,17 +137,17 @@ tiers:
       value: With sign-in
     rank: 4
 - tier: B
-  label: Good, with limits
+  label: Useful, with strings
   apps:
   - name: MyMusicTheory
     appId: 1282574364
     platforms: iPhone, iPad, Mac (M1+), Apple Vision
     price: Free; $8.99 Premium Upgrade (period not stated)
-    freeTier: Free download with lessons, exercises and quizzes. The listing does not say which parts are free.
+    freeTier: Free download with lessons, exercises and quizzes. Apple's page doesn't say which parts are free.
     ads: Not stated
     key: Key signatures, intervals, chords, scales, rhythm, clefs
     bestFor: Students prepping for ABRSM grades 1 to 5.
-    verdict: 'MyMusicTheory has wide coverage: key signatures to seven accidentals, extended chords, eight clef types and rhythm up to double-dotted notes. It is built with ABRSM grades 1 to 5 in mind, though it does not claim to cover the whole syllabus. The free tier is not described, so you cannot judge value before installing.'
+    verdict: 'Wide coverage: key signatures to seven accidentals, extended chords, eight clef types and rhythm up to double-dotted notes. It is built around ABRSM grades 1 to 5 without claiming the whole syllabus. Nothing describes the free tier, so you only find out its value after installing.'
     pros:
     - Broad topic list including eight clefs
     - Single $8.99 premium upgrade listed, no subscription shown
@@ -175,7 +175,7 @@ tiers:
     ads: Not stated
     key: Intervals, chords, scales, rhythm, sight reading, melodic dictation, fretboard
     bestFor: Musicians who want a broad ear and rhythm trainer with a fretboard tool.
-    verdict: 'Perfect Ear covers a lot: ear exercises, rhythm reading, sight reading, melodic dictation, a fretboard trainer and a custom exercise editor, with guided courses from beginner to advanced. The in-app purchase list is cluttered, with ten entries including seasonal sale items. It is more ear and rhythm than pure theory.'
+    verdict: 'Ear exercises, rhythm reading, sight reading, melodic dictation, a fretboard trainer and a custom exercise editor, with guided courses from beginner to advanced. The ten in-app purchases, seasonal sale items included, are a mess. It leans toward ear and rhythm rather than theory.'
     pros:
     - Guided courses from beginner to advanced
     - Custom exercise editor and fretboard trainer
@@ -199,11 +199,11 @@ tiers:
     appId: 1242467844
     platforms: iPhone, iPad, Mac, Apple Vision
     price: Free; Annual $29.99 or $39.99 listed, $79.99 lifetime listed
-    freeTier: Listing mentions a free trial but does not state its length or what the free version includes.
+    freeTier: The listing mentions a free trial but gives no length and doesn't say what the free version includes.
     ads: Not stated
     key: Circle of fifths, chord progressions, 80+ scales, Roman and Nashville numbers
     bestFor: Songwriters and guitarists who want chords, scales and keys in one place.
-    verdict: 'Tonaly is more a songwriting reference than a theory course. It covers the circle of fifths, chord progressions, 80+ scales, Roman and Nashville numbers, plus MIDI and PDF export. It scores 4.8 from 6,400 ratings. It does not teach from scratch, and the price list is messy: two annual prices, a weekly plan at $2.99 and three supporter tiers.'
+    verdict: 'A songwriting reference rather than a theory course: circle of fifths, chord progressions, 80+ scales, Roman and Nashville numbers, with MIDI and PDF export. It scores 4.8 from 6,400 ratings. Nothing teaches from scratch, and the prices are messy: two annual prices, a $2.99 weekly plan and three supporter tiers.'
     pros:
     - 80+ scales across guitar, piano, bass, ukulele and strings
     - MIDI and PDF lead sheet export
@@ -225,7 +225,7 @@ tiers:
       value: $2.99 listed
     rank: 7
 - tier: C
-  label: Narrow or pricey
+  label: Narrow, or costs more
   apps:
   - name: EarMaster - Music Theory
     appId: 1105030163
@@ -235,7 +235,7 @@ tiers:
     ads: Not stated
     key: Ear training, sight-singing, rhythm, solfege, jazz exercises
     bestFor: Music students who need sight-singing and exam prep.
-    verdict: 'EarMaster is strong for sight-singing with microphone feedback and covers ABRSM and RCM exam prep. Most of that depth is bought piece by piece: bundles at $7.99 to $14.99 and single modules at $0.99 to $9.99. Despite the name, it is not a theory course, and a 321 MB download plus 433 ratings is a thin base.'
+    verdict: 'Good at sight-singing, with microphone feedback, and it covers ABRSM and RCM exam prep. Most of that depth is bought piece by piece: bundles at $7.99 to $14.99, single modules at $0.99 to $9.99. Despite the name it is not a theory course, and 433 ratings is a thin base for a 321 MB download.'
     pros:
     - Sight-singing with microphone feedback
     - Free Beginner's Course lessons
@@ -258,21 +258,21 @@ tiers:
     rank: 8
 faq:
 - q: What is the best free music theory app?
-  a: For ear training, Earpeggio. It is free, lists no in-app purchases and says no ads. For written theory, Waay has seven free videos and exercises, then asks for $59.99 a year.
+  a: 'Earpeggio, for ear training: free, no in-app purchases listed, no ads. For written theory, Waay gives seven free videos and exercises, then asks $59.99 a year.'
 - q: What is the best music theory app for beginners?
-  a: Waay. It teaches the 12 notes, intervals, keys, scales and chords through short videos and exercises, and the first seven are free.
+  a: Waay, whose short videos and exercises cover the 12 notes, intervals, keys, scales and chords. The first seven are free.
 - q: Which music theory app is a one-time purchase?
-  a: Tenuto ($4.99) and Theory Lessons ($2.99) are paid downloads with no in-app purchases listed. MyMusicTheory lists an $8.99 premium upgrade.
+  a: Tenuto ($4.99) and Theory Lessons ($2.99), neither with in-app purchases. MyMusicTheory sells a single $8.99 premium upgrade.
 - q: How much does Waay cost?
-  a: The listing shows $7.99 per month, $59.99 per year and a $109.99 plan with no stated period. A $2.99 Teacher Mode is separate.
+  a: $59.99 a year or $7.99 a month, plus a $109.99 plan with no stated period. Teacher Mode is a separate $2.99.
 - q: Is Tenuto good for beginners?
-  a: Not alone. The listing says it has no lessons. Pair it with Theory Lessons ($2.99) or a course such as Waay.
+  a: Not alone, since it has no lessons. Pair it with Theory Lessons ($2.99) or a course such as Waay.
 - q: Which app is best for ear training?
-  a: Earpeggio is free with 13 exercises. Perfect Ear and EarMaster go further, but they sell content through in-app purchases.
+  a: Earpeggio is free with 13 exercises. Perfect Ear and EarMaster go further, but you buy the extra content.
 - q: Which app is best for songwriting theory?
-  a: Tonaly. It covers the circle of fifths, chord progressions, 80+ scales and MIDI export. It lists a $79.99 lifetime option and annual plans at $29.99 or $39.99.
+  a: 'Tonaly: circle of fifths, chord progressions, 80+ scales and MIDI export. Annual plans are $29.99 or $39.99, or $79.99 for lifetime.'
 - q: Can I prepare for ABRSM theory with an app?
-  a: MyMusicTheory and EarMaster both mention ABRSM prep, and both say they are not affiliated with ABRSM. MyMusicTheory targets levels 1 to 5 and does not claim full syllabus coverage.
+  a: Partly. MyMusicTheory (levels 1 to 5, not the full syllabus) and EarMaster both mention ABRSM prep, and neither is affiliated with ABRSM.
 ---
 
 ## How we ranked them

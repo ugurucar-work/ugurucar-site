@@ -3,12 +3,10 @@ title: Best Metronome Apps 2026
 seoTitle: 'Best Metronome Apps 2026: Free and Paid iPhone Picks'
 h1: Best Metronome Apps for iPhone in 2026, Ranked by Price and Features
 description: Eight iPhone metronome apps ranked on free tier, ads, price and rhythm features. Prices checked December 5, 2026.
-intro: 'A metronome app does one job: keep steady time. Most of them do it well, so the real differences are money and clutter. Some hide subdivisions behind a paywall. Some show ads while you practice. A few ask for a subscription to do what a $3 app does.
+intro: 'A metronome keeps time. Most do it well, so the differences are money and clutter: subdivisions behind a paywall, ads while you practice, and subscriptions for what a $3 app does.
 
 
-  **Short version:** Tempo is our top pick. It costs $2.99 once, lists no ads and collects no data, and it has 35 time signatures and a practice coach mode. Metronome Beats Pro is the best choice if you want a free start with deep rhythm tools. Smart Metronome & Tuner is the best fully free option if you can live with ads.
-
-  '
+  Tempo costs $2.99 once, lists no ads and collects no data. It has 35 time signatures and a Coach Mode. Metronome Beats Pro gives deep rhythm tools on a free start. Smart Metronome & Tuner is the best completely free one, if you can live with ads.'
 category: Music Tools
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
@@ -17,7 +15,7 @@ keyLabel: Rhythm features
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Buy this one
   apps:
   - name: Tempo - Metronome with Setlist
     appId: 304731501
@@ -27,7 +25,7 @@ tiers:
     ads: Not stated (privacy label says data not collected)
     key: 35 time signatures, 10 to 800 BPM, setlists, Coach Mode (muted bars), tap tempo
     bestFor: Players who want a clean, serious metronome for a one-time price.
-    verdict: Tempo gets the most for the least money. A single $2.99 payment covers 35 time signatures including 5/8, 7/8 and 12/8, setlists with sharing, and a tempo range of 10 to 800 BPM. Coach Mode alternates audible and muted bars, which is a real practice tool. The privacy label says it collects no data. It has a 4.8 rating from about 5,000 ratings.
+    verdict: One $2.99 payment covers 35 time signatures including 5/8, 7/8 and 12/8, shareable setlists and a range of 10 to 800 BPM. Coach Mode alternates audible and muted bars, which is a real practice tool. Its privacy label lists no data collected, and it holds a 4.8 from about 5,000 ratings.
     pros:
     - One payment, no subscription
     - Privacy label lists no data collected
@@ -35,7 +33,7 @@ tiers:
     - Works with Bluetooth page-turn pedals and headphone remotes
     cons:
     - No free version to try first
-    - The listing does not mention subdivisions or polyrhythms
+    - No mention of subdivisions or polyrhythms
     - Requires iOS 17 or later
     notFor: you need polyrhythms or a free app
     facts:
@@ -49,17 +47,17 @@ tiers:
       value: Up to 2 bars of voice count-in
     rank: 1
 - tier: A
-  label: Excellent, with a catch
+  label: Strong, each with a catch
   apps:
   - name: Metronome Beats Pro
     appId: 1486779670
     platforms: iPhone, iPad, Apple Watch, Mac (M1+), Apple Vision
-    price: Free; $8.99 unlock listed (one-time, likely)
-    freeTier: Free download. The listing does not say exactly which features are free. A $8.99 purchase is described as saving presets and setlists and creating songs.
+    price: Free; $8.99 unlock listed, no period given
+    freeTier: Free download. Which features are free isn't spelled out. A $8.99 purchase is described as saving presets and setlists and creating songs.
     ads: Yes, listing says it contains advertising
     key: 1 to 900 BPM, up to 16 subdivisions per beat, polyrhythms, swing, tempo trainer
     bestFor: Drummers and anyone who wants subdivisions, polyrhythms and a tempo trainer.
-    verdict: This is the deepest app here on paper. It lists a 1 to 900 BPM range, up to 16 clicks per beat, polyrhythms, swing, a built-in drum machine and a trainer that speeds up or mutes bars. The catch is the free version shows ads and the presets and setlists need the $8.99 purchase. It still costs far less than a yearly subscription app.
+    verdict: 'On paper this is the deepest app here: 1 to 900 BPM, up to 16 clicks per beat, polyrhythms, swing, a drum machine and a trainer that speeds up or mutes bars. The free version shows ads, and presets and setlists need the $8.99 purchase. That''s still far under a yearly subscription.'
     pros:
     - Polyrhythms, swing and 16 subdivisions per beat
     - Tempo trainer that speeds up or mutes bars
@@ -88,7 +86,7 @@ tiers:
     ads: Contains advertising per listing (the description also says the free version has an ad-free interface; the page does not reconcile the two)
     key: Subdivisions, polyrhythm, practice mode, rhythm trainer (Pro)
     bestFor: People who want to buy only the features they use.
-    verdict: 'Pro Metronome sells its features one by one: subdivisions $0.99, polyrhythm $0.99, playlists $1.99, or everything with Pro at $3.99. A monthly plan at $0.99 and an annual plan at $3.99 are also listed. Timing is stated as plus or minus 20 microseconds, and it supports Ableton Link and MIDI pedals. The long IAP list is confusing, though.'
+    verdict: 'Features are sold one by one: subdivisions $0.99, polyrhythm $0.99, playlists $1.99, or all of it with Pro at $3.99. A $0.99 monthly and $3.99 annual plan also appear. Timing is stated as plus or minus 20 microseconds, with Ableton Link and MIDI pedal support. The long purchase list is a mess.'
     pros:
     - Cheap Pro unlock at $3.99
     - Polyrhythm, practice mode and rhythm trainer
@@ -117,7 +115,7 @@ tiers:
     ads: Yes, the listing shows advertising
     key: Repeat mode (auto speed-up), program mode, setlists, drum machine, recorder
     bestFor: Students who want a full-featured app and do not want to pay.
-    verdict: This is the most generous free app on the list. The listing shows no in-app purchases, yet it includes program mode with time signature and tempo changes, repeat mode that raises the speed automatically, setlists, a practice log and a drum machine. You pay with ads. One reviewer also says complex subdivisions are awkward.
+    verdict: The most generous free app on the list, with no in-app purchases shown. It has a program mode for tempo and meter changes, a repeat mode that speeds up on its own, setlists, a practice log and a drum machine. You pay in ads, and one reviewer finds complex subdivisions awkward.
     pros:
     - No in-app purchases listed
     - Repeat and program modes for structured practice
@@ -139,17 +137,17 @@ tiers:
       value: Not stated
     rank: 4
 - tier: B
-  label: Good, but narrower
+  label: Narrower
   apps:
   - name: The Metronome by Soundbrenner
     appId: 1048954353
     platforms: iPhone, iPad, Mac (M1+), Apple Vision
     price: Soundbrenner Plus subscription listed from $4.99 to $79.99 (billing periods not stated)
-    freeTier: Free download. The listing does not spell out what is free and what needs Plus.
+    freeTier: Free download. The page doesn't separate free from Plus.
     ads: Not stated
     key: Time signatures, subdivisions 1 to 7, 20+ sounds, setlists, swing
     bestFor: Players who already use a Soundbrenner wearable or want a polished interface.
-    verdict: It is a well-made app with 20+ sounds, setlists, a practice tracker with goals and streaks, and a tuner with over 100 profiles. The pricing is the problem. Subscription entries run from $4.99 to $79.99 with no labeled periods, and the listing does not say what the free app includes. Pick it for the design, not the value.
+    verdict: 'Well made, with 20+ sounds, setlists, a practice tracker with goals and streaks, and a tuner with over 100 profiles. The pricing is the trouble: Plus entries run from $4.99 to $79.99 and none has a period. Buy it for the design, not the value.'
     pros:
     - Polished design and a practice tracker with streaks
     - Subdivisions from 1 to 7 with beat accents
@@ -178,7 +176,7 @@ tiers:
     ads: Not stated
     key: Tap tempo, subdivisions, time signatures, playlists, Watch haptics
     bestFor: Anyone who wants a simple, free metronome with a Watch app.
-    verdict: Pulse keeps things simple. It lists tap tempo, subdivisions, time signatures, playlists, custom click sounds and Apple Watch haptics, with no purchases. It is from the MuseScore team. Reviewers report the Watch app stops when you lower your wrist, and the developer has not supplied privacy details.
+    verdict: 'Kept simple: tap tempo, subdivisions, time signatures, playlists, custom click sounds and Apple Watch haptics, with no purchases. It comes from the MuseScore team. Reviewers say the Watch app stops when you lower your wrist.'
     pros:
     - Free with no in-app purchases listed
     - Apple Watch haptic beat
@@ -204,12 +202,12 @@ tiers:
   - name: Metronome Pro - Beat & Tempo
     appId: 1439767245
     platforms: iPhone, iPad, Apple Vision
-    price: Free; Premium Pass listed at $39.99 to $49.99 (annual, likely) and weekly passes up to $8.99
+    price: Free; Premium Pass listed at $39.99 to $49.99, annual and weekly passes up to $8.99
     freeTier: Basic metronome with 30 to 250 BPM. The listing says rhythm games need premium for full access.
     ads: Yes, listing says it contains advertising
     key: 30 to 250 BPM, time signatures, subdivisions, 15+ sounds, rhythm games
     bestFor: Casual users who like rhythm games.
-    verdict: The metronome part is basic, and the money model is the issue. The listing shows weekly passes of $3.99 to $8.99 and annual passes of $39.99 to $49.99 for a tool that costs $2.99 elsewhere on this list. Reviewers criticize the free version's limits and the weekly price. Pick something else.
+    verdict: 'The metronome itself is basic and the money model is the problem: weekly passes of $3.99 to $8.99 and annual passes of $39.99 to $49.99, for a tool that costs $2.99 elsewhere on this list. Reviewers complain about the free limits and the weekly price.'
     pros:
     - 30 to 250 BPM with tap tempo
     - Rhythm games for practice
@@ -232,12 +230,12 @@ tiers:
   - name: Metronome (MetroTimer)
     appId: 416443133
     platforms: iPhone, iPad, Mac (M1+)
-    price: Free; MetroTimer Pro $9.99 (one-time, likely)
+    price: Free; MetroTimer Pro $9.99, no period given
     freeTier: Practice timer, visual beat and LED flash, 8 sounds, tap tempo and background mode.
     ads: Yes, listing says it contains advertising
     key: 'Pro: custom time signatures, accents, subdivisions, beat editor, presets'
     bestFor: Players who want a timer next to a basic click.
-    verdict: The free version covers the basics plus a practice timer. Custom time signatures, accents, subdivisions and presets all sit behind a $9.99 Pro unlock. That is the highest one-time price in this list and it needs iOS 18. Tempo and Beats Pro give more for less.
+    verdict: Free covers the basics plus a practice timer. Custom time signatures, accents, subdivisions and presets are behind a $9.99 Pro unlock, the highest one-time price here, and it needs iOS 18.
     pros:
     - Built-in practice timer
     - LED flash and 8 sounds in the free version
@@ -287,7 +285,7 @@ We scored each app on these criteria, in this order:
 5. **Beginner friendliness.** How easy the listing suggests it is to start.
 6. **Ratings.** A minor signal only.
 
-Sources were the US App Store listings, Apple's public lookup data and published prices. Prices were checked on December 5, 2026. Where a listing does not label a billing period, we say so.
+Sources were the US App Store listings, Apple's public lookup data and published prices. Prices were checked on December 5, 2026. Where a billing period isn't labeled, we say so.
 
 These apps were not hands-on tested for this list; the ranking comes from App Store listings, developer pages and published prices.
 

@@ -3,12 +3,9 @@ title: Best Music Notation and Composing Apps 2026
 seoTitle: 'Best Music Notation Apps 2026: Ranked by Export'
 h1: Best Music Notation and Composing Apps in 2026, Ranked
 description: Eight music notation and composing apps for iPhone and iPad ranked by free export, price, ads and features. See which is worth installing.
-intro: 'Writing a score on a phone is only useful if you can get it out. Export is the make-or-break feature. Some apps give you MusicXML, MIDI and PDF for free. Others hide a watermark or lock the formats behind a subscription.
+intro: 'A score you cannot get off your phone is a dead end, so export decides this list. Some apps hand you MusicXML, MIDI and PDF for free. Others stamp a watermark on the page or lock the formats behind a subscription.
 
-
-  **Short version:** Notion is our top pick because the listing shows MusicXML, MIDI, PDF, WAV and MP3 export in the free version, with no ads mentioned. Flat is the best alternative for collaboration, and Score Creator is worth a look if you want a one-time purchase.
-
-  '
+  Notion is first because its listing shows MusicXML, MIDI, PDF, WAV and MP3 export in the free version, with no ads mentioned. Flat is better if you share scores with other people, and Score Creator suits anyone who would rather buy once.'
 category: Music Tools
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
@@ -17,7 +14,7 @@ keyLabel: Export
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Free export
   apps:
   - name: Notion
     appId: 475820434
@@ -27,7 +24,7 @@ tiers:
     ads: None mentioned on its listing
     key: 'Free: MusicXML, MIDI, PDF, WAV, MP3'
     bestFor: Writing real scores and moving them to other software
-    verdict: Notion gives away what others charge for. The listing shows unlimited staves and a full export list in the free tier. The $14.99 bundle adds handwriting recognition, layout control, extra sounds and more audio formats. The 3.08 rating on 72 ratings is the red flag, so try the free version before buying anything.
+    verdict: Unlimited staves and a full export list, both in the free tier, which other apps charge for. The $14.99 bundle adds handwriting recognition, layout control, extra sounds and more audio formats. The red flag is a 3.08 rating from 72 ratings, so use the free version before you buy.
     pros:
     - MusicXML, MIDI, PDF, WAV and MP3 export in the free tier
     - Unlimited staves, all editing features free
@@ -47,7 +44,7 @@ tiers:
       value: Guitar tablature supported
     rank: 1
 - tier: A
-  label: Excellent, with trade-offs
+  label: Strong, with catches
   apps:
   - name: Flat
     appId: 1177592149
@@ -57,14 +54,14 @@ tiers:
     ads: Not stated
     key: Import MusicXML, MIDI and PDF; advanced part export in Power
     bestFor: Teachers and bands who share and edit a score together
-    verdict: Flat is built around sharing. Real-time collaboration and comments are free. The listing does not state the free export formats, and the yearly price shows three different values. Power adds 180+ instruments, version history and print options. PDF import uses paid credits.
+    verdict: 'Built around sharing: real-time collaboration and comments are free. The page does not name the free export formats, and the yearly price appears with three different values. Power adds 180+ instruments, version history and print options, and PDF import uses paid credits.'
     pros:
     - Real-time collaboration and inline comments are free
     - Works on iPhone, iPad, Mac and in a browser
     - 4.6 rating across 7.2K ratings
     - Free guitar tab and fretboard input
     cons:
-    - Free export formats are not listed on the page
+    - Free export formats are not named
     - Three yearly prices and four lifetime prices listed with no labels
     - PDF import costs credits ($9.99 for 30)
     notFor: you want a one-time price you can read clearly
@@ -75,7 +72,7 @@ tiers:
       value: Real-time, free
     rank: 2
 - tier: B
-  label: Good for one job
+  label: One job each
   apps:
   - name: Score Creator
     appId: 627486149
@@ -85,7 +82,7 @@ tiers:
     ads: Not stated
     key: MIDI, MusicXML and PDF export; WAV, M4A, MP3 audio
     bestFor: Anyone who wants MusicXML and MIDI export plus a lifetime option
-    verdict: 'The broadest export list on the listing: MIDI, MusicXML, PDF, and WAV, M4A or MP3 audio, including single tracks. A $89.99 lifetime option exists. The 3.54 rating across 496 ratings is the weak spot, and the page does not say what ''basic'' versus ''full'' means.'
+    verdict: 'The broadest export list on the listing: MIDI, MusicXML, PDF, and WAV, M4A or MP3 audio, including single tracks. A $89.99 lifetime option exists. The 3.54 rating across 496 ratings is the weak spot, and the page never explains ''basic'' versus ''full''.'
     pros:
     - Exports MIDI, MusicXML and PDF
     - Audio export as WAV, M4A or MP3, full mix or per track
@@ -110,7 +107,7 @@ tiers:
     ads: None mentioned on its listing
     key: Export not stated on the listing
     bestFor: Sibelius desktop users who want to edit on an iPad
-    verdict: A familiar engine on a tablet, with Apple Pencil support and an onscreen keypad. The mobile version is included free with desktop Sibelius, and the listing says some notation and layout features exist only on desktop. The listing mentions MusicXML for import only and does not list export formats.
+    verdict: A familiar engine on a tablet, with Apple Pencil support and an onscreen keypad. Some notation and layout features exist only on desktop. MusicXML is mentioned for import only; no export formats are listed.
     pros:
     - Apple Pencil, keypad and Command Search
     - MIDI keyboard recording with Flexi-time
@@ -136,7 +133,7 @@ tiers:
     ads: Yes, in the free version
     key: MusicXML import and export, MIDI export, PDF and PNG
     bestFor: Occasional use with MusicXML and MIDI export
-    verdict: 'Export is solid on paper: MusicXML both ways, MIDI, PDF and PNG. The free version shows ads, and no-watermark PNG export needs a subscription. The description and the in-app list disagree on the subscription price, so verify before you pay.'
+    verdict: 'On paper the export is solid: MusicXML both ways, MIDI, PDF and PNG. The free version shows ads, and watermark-free PNG needs a subscription. The description and the in-app list disagree on the subscription price, so check before you pay.'
     pros:
     - MusicXML import and export
     - MIDI and PDF export
@@ -153,7 +150,7 @@ tiers:
       value: Same developer as Composer Pro
     rank: 5
 - tier: C
-  label: Niche or limited
+  label: Narrow use
   apps:
   - name: MuseScore
     appId: 835731296
@@ -163,7 +160,7 @@ tiers:
     ads: Not stated (reviewers report upgrade popups)
     key: PDF, MIDI and MP3 export (Pro features)
     bestFor: Playing along with scores, not writing them
-    verdict: The mobile app is a score player. The listing does not describe in-app score editing, and reviewers say they create scores in MuseScore Studio on a computer. Export to PDF, MIDI and MP3 is a Pro feature. Great for rehearsal, wrong for composing on a phone.
+    verdict: On the phone this is a score player; reviewers say they write scores in MuseScore Studio on a computer. Export to PDF, MIDI and MP3 is a Pro feature. Good for rehearsal, wrong for composing.
     pros:
     - Huge score library to play and practice
     - 4.61 rating across 80.6K ratings
@@ -186,7 +183,7 @@ tiers:
     ads: Yes, in the free version
     key: PDF, JPG, PNG and audio; no MIDI on iOS
     bestFor: Sharing a quick sketch as an image or audio clip
-    verdict: Maestro exports images, PDF and audio, but the developer says MIDI output is not available on iOS and the Concert Hall is missing. That limits it for anyone who needs to move a score into other software. The ad-free purchase is a fair $9.99.
+    verdict: Exports images, PDF and audio, but the developer says MIDI output is not available on iOS and the Concert Hall is missing, which hurts if you move scores into other software. The $9.99 ad-free purchase is fair.
     pros:
     - Exports JPG, PNG, PDF and audio
     - One-time $9.99 ad-free purchase
@@ -207,7 +204,7 @@ tiers:
     ads: Yes, in the free version
     key: No-watermark image export only (as listed)
     bestFor: Quick sketches on a small screen
-    verdict: The only export the listing names is watermark-free image export for subscribers. It does not mention MIDI, PDF or MusicXML. At $49.99/year with ads in the free tier, other apps give more.
+    verdict: The only export it names is watermark-free images for subscribers, with no mention of MIDI, PDF or MusicXML. At $49.99/year with ads in the free tier, other apps give more.
     pros:
     - Up to 8 parts and transposing instruments with a subscription
     - 4.47 rating across 711 ratings
@@ -222,17 +219,17 @@ tiers:
     rank: 8
 faq:
 - q: What is the best music notation app for iPad?
-  a: Notion is our top pick for free export. Flat is better for sharing a score, and Sibelius suits people who already use the desktop version.
+  a: Notion, for its free export. Flat is better for sharing a score, and Sibelius suits people who already use the desktop version.
 - q: Is there a free music notation app with MusicXML export?
   a: Notion lists MusicXML, MIDI, PDF, WAV and MP3 export as free. Score Creator lists MusicXML export, but its free limits are not stated.
 - q: Can MuseScore write music on iPhone?
-  a: The App Store listing describes playing and practicing scores. It does not describe in-app score creation. Reviewers say they write scores in MuseScore Studio on a computer.
+  a: Not really. The listing describes playing and practicing scores, and reviewers say they write scores in MuseScore Studio on a computer.
 - q: How much does Sibelius cost on iPad?
   a: Sibelius Artist is listed at $5.99 a month and Ultimate at $12.99 a month. The base app is free with up to 8 staves.
 - q: How much is Flat?
   a: Flat Power is listed at $9.99/month, with yearly prices of $29.99, $39.99 and $49.99 and lifetime prices from $119 to $299.99. The page does not label which is which.
 - q: Which notation app has no ads?
-  a: Notion and Sibelius do not mention ads. Maestro, Notation Pad and Composer Pro list advertising in the free version.
+  a: Notion and Sibelius, which do not mention ads. Maestro, Notation Pad and Composer Pro list advertising in the free version.
 - q: Can I export MIDI from a notation app on iPhone?
   a: Notion, Notation Pad, Score Creator and MuseScore Pro list MIDI export. Maestro says MIDI output is not available on iOS.
 - q: Do these apps work with handwriting?

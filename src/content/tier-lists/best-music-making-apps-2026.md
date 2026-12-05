@@ -6,7 +6,7 @@ description: Eight music making apps and mobile DAWs for iPhone ranked by free t
 intro: 'A music making app can be a full studio in your pocket or a loop toy. The main questions are how many tracks you get, what is free, and whether the app wants a subscription. Some apps charge once. Others lock basic things behind a monthly plan.
 
 
-  **Short version:** GarageBand is the best pick: free, no ads listed, and up to 32 tracks. BandLab is the best alternative if you want unlimited tracks and cloud saving, and you can live with ads. Cubasis 3 is the serious option for $49.99 with unlimited audio and MIDI tracks.
+  GarageBand is free, lists no ads and gives you 32 tracks, which is enough for most first songs. You only need something else if 32 feels tight. BandLab is the free, ad-supported way to get unlimited tracks, and Cubasis 3 is the $49.99 one-time buy for serious work.
 
   '
 category: Music Production
@@ -17,7 +17,7 @@ keyLabel: Tracks
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Open this first
   apps:
   - name: GarageBand
     appId: 408709785
@@ -27,7 +27,7 @@ tiers:
     ads: None mentioned on its listing
     key: Up to 32 tracks
     bestFor: Beginners and anyone who wants a complete free studio on iPhone
-    verdict: GarageBand is free, from Apple, and has no purchases or ads listed. You get Touch Instruments, Drummer, Smart Instruments, amps and Live Loops. It supports Audio Unit extensions for third-party plug-ins. The weak points are a 32-track cap and the fact that it only runs on Apple devices.
+    verdict: From Apple, free, with no purchases or ads listed. Touch Instruments, Drummer, Smart Instruments, amps and Live Loops come with it, and Audio Unit extensions let third-party plug-ins in. The 32-track cap and Apple-only support are the weak points.
     pros:
     - Fully free with no ads or purchases listed
     - Drummer, Smart Instruments and Live Loops make songs fast
@@ -47,7 +47,7 @@ tiers:
       value: '32'
     rank: 1
 - tier: A
-  label: Great picks
+  label: When 32 tracks is not enough
   apps:
   - name: BandLab
     appId: 968585775
@@ -57,7 +57,7 @@ tiers:
     ads: Yes, in the free version
     key: Unlimited tracks
     bestFor: Free unlimited tracks with cloud saving and collaboration
-    verdict: BandLab is the most generous free studio. Unlimited tracks, cloud storage, a drum machine and AI tools like SongStarter and AutoPitch are listed. The cost is ads and a Pro membership that runs $149.99 for 12 months. It is a strong pick if GarageBand's 32 tracks feel tight.
+    verdict: 'The most generous free studio here: unlimited tracks, cloud storage, a drum machine and AI tools like SongStarter and AutoPitch. You pay in ads, and Pro membership is $149.99 for 12 months. Try it when GarageBand''s 32 tracks feel tight.'
     pros:
     - Unlimited tracks on the free plan
     - Free song cloud storage
@@ -84,7 +84,7 @@ tiers:
     ads: None mentioned on its listing
     key: Unlimited audio and MIDI tracks
     bestFor: Serious producers who want a desktop-style DAW and hate subscriptions
-    verdict: Cubasis 3 is the pro tool in this group. It lists unlimited audio and MIDI tracks, a 32-bit float engine, MIDI editing, and support for Audio Units and Audiobus. It costs $49.99 once and lists no ads or data collection. Plug-in bundles are extra, and the learning curve is steep.
+    verdict: 'This is the pro tool of the group: unlimited audio and MIDI tracks, a 32-bit float engine, MIDI editing, Audio Units and Audiobus. $49.99 once, with no ads or data collection listed. Plug-in bundles cost extra and the learning curve is steep.'
     pros:
     - Unlimited audio and MIDI tracks
     - One-time price, no ads, no data collected per the listing
@@ -103,7 +103,7 @@ tiers:
       value: iOS 17.7 or later
     rank: 3
 - tier: B
-  label: Good, with trade-offs
+  label: Simpler or cheaper
   apps:
   - name: Reason Compact
     appId: 1253419004
@@ -113,7 +113,7 @@ tiers:
     ads: Not stated
     key: Not stated (three instruments plus a MIDI note grid)
     bestFor: Beginners who want a simple, guided way to build a track
-    verdict: Reason Compact is easy to start. The smart keyboard keeps notes in key, and a Chords tool helps with harmony. It exports to the Reason desktop studio. The listing does not state a track limit, and the three main instruments are $9.99 each in the shop.
+    verdict: Easy to start with. The smart keyboard keeps you in key, a Chords tool helps with harmony, and projects export to the Reason desktop studio. Apple's page gives no track limit, and the three main instruments are $9.99 each in the shop.
     pros:
     - Smart keyboard plays in key
     - 16 free drumkits
@@ -137,7 +137,7 @@ tiers:
     ads: Yes, in the free version
     key: 8 tracks free; unlimited on paid plans
     bestFor: Recording bands and vocals with cheap plans
-    verdict: n-Track is a capable recorder. The free tier is 8 tracks and 2 effects per track. Paid plans start at $1.49 a month for unlimited tracks, and Suite is $29.49 per year with a large loop library. The listing shows ads, and the pricing ladder is confusing.
+    verdict: A capable recorder. Free gets 8 tracks and 2 effects per track; paid plans from $1.49 a month remove the track limit, and Suite is $29.49 a year with a large loop library. Ads show up, and the pricing ladder is confusing.
     pros:
     - Unlimited tracks from $1.49 a month
     - Multichannel USB audio interface support
@@ -163,7 +163,7 @@ tiers:
     ads: Not stated
     key: Not stated
     bestFor: Hobbyists who want a guided, loop-driven music maker
-    verdict: 'Medly gives a 7-day free trial of Member, which unlocks 3,500+ instruments, loops and features. Free is limited: 4 bars of recording. At $59.99 a year it is pricier than GarageBand, which is free. The track count is not listed.'
+    verdict: 'A 7-day Member trial unlocks 3,500+ instruments, loops and features. Free recording stops at 4 bars. At $59.99 a year it costs more than GarageBand, which costs nothing, and no track count is listed.'
     pros:
     - Starter Pack with 17 instruments and 100+ loops
     - 7-day free trial
@@ -180,7 +180,7 @@ tiers:
       value: Medly Labs
     rank: 6
 - tier: C
-  label: Skippable unless you like the format
+  label: Skip unless the format suits you
   apps:
   - name: Soundtrap
     appId: 991031323
@@ -190,7 +190,7 @@ tiers:
     ads: Not stated
     key: Not stated
     bestFor: Schools and collaborating in the cloud
-    verdict: Soundtrap has 400+ built-in instruments and cloud sync with version history. The listing shows ten purchase tiers from $4.99 to $199.99 and does not label periods or state free-tier limits. A reviewer says some samples now sit behind a paywall. That vagueness drops it to C.
+    verdict: 400+ built-in instruments and cloud sync with version history. But ten purchase tiers run from $4.99 to $199.99 with no periods labeled and no free-tier limits given. A reviewer says some samples now sit behind a paywall. That vagueness drops it to C.
     pros:
     - 400+ built-in instruments
     - Cloud sync with version history
@@ -213,7 +213,7 @@ tiers:
     ads: None mentioned on its listing
     key: 127 tracks
     bestFor: Keeping an older sequencer you already own
-    verdict: Music Studio has a 127-track sequencer and 124 free instruments, but the last listed update is version 2.11.1 from December 30, 2020. It is rated 3.76 from 427 US ratings. It does not list AUv3 support. Cubasis 3 is the better paid choice.
+    verdict: A 127-track sequencer and 124 free instruments, but the last update is version 2.11.1 from December 30, 2020. It is rated 3.76 from 427 US ratings and lists no AUv3 support. Cubasis 3 is the better paid choice.
     pros:
     - 127-track sequencer
     - 124 free instruments, 100 drum loops
@@ -232,19 +232,19 @@ tiers:
     rank: 8
 faq:
 - q: What is the best free music making app for iPhone?
-  a: GarageBand. It is free, lists no ads or purchases, and allows up to 32 tracks.
+  a: 'GarageBand: free, no ads or purchases listed, up to 32 tracks.'
 - q: Is GarageBand really free?
-  a: Yes. The US listing shows Free and no in-app purchases.
+  a: Yes. The US listing shows no price and no in-app purchases.
 - q: Which music making app has unlimited tracks?
-  a: BandLab lists unlimited multitrack projects for free. Cubasis 3 lists unlimited audio and MIDI tracks for $49.99. n-Track is unlimited on paid plans from $1.49 a month.
+  a: BandLab, for free. Cubasis 3 is unlimited for $49.99, and n-Track on paid plans from $1.49 a month.
 - q: Is there a music making app with no ads?
-  a: GarageBand, Cubasis 3 and Music Studio list no ads. BandLab and n-Track list ads.
+  a: GarageBand, Cubasis 3 and Music Studio list none. BandLab and n-Track list ads.
 - q: How much does BandLab Pro cost?
-  a: The US listing shows Membership Pro at $149.99 for 12 months and $14.99 for 1 month.
+  a: $149.99 for 12 months or $14.99 for one month.
 - q: What is the best DAW for iPhone?
-  a: Cubasis 3 is the most capable at $49.99. GarageBand is the best free one.
+  a: Cubasis 3 at $49.99 is the most capable; GarageBand is the best free one.
 - q: Can I make music on iPhone for free?
-  a: 'Yes. GarageBand, BandLab and Reason Compact are free to download. Free limits differ: GarageBand has 32 tracks, BandLab is unlimited, n-Track free is 8 tracks.'
+  a: 'Yes, with GarageBand, BandLab or Reason Compact. Limits differ: GarageBand allows 32 tracks, BandLab is unlimited, free n-Track gives 8.'
 ---
 
 ## How we ranked them

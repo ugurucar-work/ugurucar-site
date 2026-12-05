@@ -6,7 +6,7 @@ description: Kids karaoke apps ranked by age rating, ads and price from App Stor
 intro: 'Many karaoke apps are social networks with chat and user videos. They are rated 13+ for a reason. For kids, the questions are the age rating, ads and whether strangers can reach them.
 
 
-  **Short version:** Party Tyme Karaoke is the S pick: 4+, 44,000+ songs and no chat listed. KaraFun is a good family alternative at 4+ with parental controls. Karaoke For Kids suits toddlers but shows ads unless you pay $0.99.
+  Check the age rating before anything else. Party Tyme Karaoke is 4+ with 44,000+ songs and no chat listed, so it comes first. KaraFun is a 4+ family option with parental controls, and Karaoke For Kids fits toddlers if you will pay $0.99 to lose the ads.
 
   '
 category: Karaoke
@@ -17,7 +17,7 @@ keyLabel: Age rating
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Safest big catalog
   apps:
   - name: Party Tyme Karaoke
     appId: 1474382114
@@ -27,7 +27,7 @@ tiers:
     ads: Not stated
     key: 4+
     bestFor: Families who want a big catalog without a social network.
-    verdict: It is rated 4+, lists more than 44,000 songs, and no chat or user content appears in the listing. Premium features are not spelled out and ratings count is small at 378.
+    verdict: Rated 4+, with more than 44,000 songs and no chat or user content in the listing. Premium extras are not spelled out, and 378 ratings is a small base.
     pros:
     - Rated 4+
     - 44,000+ songs
@@ -45,7 +45,7 @@ tiers:
       value: Not stated; privacy section lists advertising data
     rank: 1
 - tier: A
-  label: Strong picks
+  label: Fine for families
   apps:
   - name: KaraFun
     appId: 431050674
@@ -55,7 +55,7 @@ tiers:
     ads: Not stated
     key: 4+ (some content may be rated higher)
     bestFor: Families singing together on a TV.
-    verdict: Rated 4+ with parental controls for content. Quizzes and team Battle suit family nights.
+    verdict: Rated 4+, with parental controls for content. Quizzes and team Battle make it a family-night app.
     pros:
     - 4+ rating with parental controls
     - Quiz and team games
@@ -78,7 +78,7 @@ tiers:
     ads: Not stated
     key: 4+
     bestFor: Casual family singing.
-    verdict: A 4+ app with a big catalog. Its listing mentions joining duets, so other users are involved.
+    verdict: A big catalog at 4+. Joining duets means other users are involved, which matters for a child.
     pros:
     - Rated 4+
     - 50,000+ songs
@@ -93,7 +93,7 @@ tiers:
       value: Not stated
     rank: 3
 - tier: B
-  label: Decent, with trade-offs
+  label: Younger or older kids only
   apps:
   - name: Karaoke For Kids
     appId: 725440463
@@ -103,7 +103,7 @@ tiers:
     ads: Yes, in the free version
     key: 4+, Made for Ages 0-5
     bestFor: Toddlers and nursery rhymes.
-    verdict: It is Made for Ages 0-5 with a parental gate. The app sells a Disable ads purchase, so ads exist. It is old, with a note that it needs updating for current iOS.
+    verdict: Made for Ages 0-5, with a parental gate. It sells a Disable ads purchase, which tells you ads exist. It is old, and a note says it needs updating for current iOS.
     pros:
     - Made for Ages 0-5
     - Parental gate
@@ -127,7 +127,7 @@ tiers:
     ads: Not stated
     key: 4+
     bestFor: Older kids learning to sing.
-    verdict: Rated 4+ and focused on lessons rather than chat. Pricing is confusing.
+    verdict: Rated 4+ and about lessons, not chat. The pricing is a mess.
     pros:
     - 4+ and no chat listed
     - Voice-type adjustment
@@ -142,7 +142,7 @@ tiers:
       value: Not stated
     rank: 5
 - tier: C
-  label: Skip for kids
+  label: Not for kids
   apps:
   - name: Karaoke For Kids 2
     appId: 1023207688
@@ -152,7 +152,7 @@ tiers:
     ads: Not stated
     key: 4+
     bestFor: Preschoolers who like hymn-style songs.
-    verdict: Only 16 tracks and 8 songs, including Jesus Loves Me, with a 3.0 rating from 20 ratings. Coin packs are sold.
+    verdict: 16 tracks and 8 songs, Jesus Loves Me among them, and a 3.0 from just 20 ratings. Coin packs are on sale.
     pros:
     - 4+
     - Cheap $5.99 full version
@@ -175,7 +175,7 @@ tiers:
     ads: Not stated
     key: 13+ (messaging, user content, social media)
     bestFor: Teens, not kids.
-    verdict: Rated 13+ with infrequent profanity, suggestive themes and chat. Not a kids app.
+    verdict: Rated 13+ for infrequent profanity, suggestive themes and chat. This is not a kids app.
     pros:
     - Huge song library
     - Free duets
@@ -191,19 +191,19 @@ tiers:
     rank: 7
 faq:
 - q: What is the safest karaoke app for kids?
-  a: Party Tyme Karaoke and KaraFun are both rated 4+ and list no chat in their descriptions.
+  a: Party Tyme Karaoke or KaraFun. Both are rated 4+ and mention no chat.
 - q: Which karaoke apps are rated 13+?
-  a: Smule, StarMaker, Sing King and Singing Machine Karaoke are 13+.
+  a: Smule, StarMaker, Sing King and Singing Machine Karaoke.
 - q: Which karaoke app has the fewest ads?
-  a: Ad status is not stated for most. Karaoke For Kids shows ads unless you buy the $0.99 removal.
+  a: Most listings don't say. Karaoke For Kids shows ads unless you buy the $0.99 removal.
 - q: Is there a karaoke app for toddlers?
-  a: Karaoke For Kids is Made for Ages 0-5, with 20 tracks and a parental gate.
+  a: Karaoke For Kids, which is Made for Ages 0-5, with 20 tracks and a parental gate.
 - q: How much does Party Tyme cost?
-  a: $4.99 monthly or $49.99 yearly, each with a 7-day trial.
+  a: $4.99 a month or $49.99 a year, both with a 7-day trial.
 - q: Does KaraFun have parental controls?
-  a: Its listing says some content may be rated higher and can be restricted with Parental Controls.
+  a: Yes. Some content may be rated higher, and Parental Controls can restrict it.
 - q: Are there in-app purchases to watch for?
-  a: Yes. Karaoke For Kids 2 sells coin packs and Smule and StarMaker sell VIP and coins.
+  a: 'Yes: coin packs in Karaoke For Kids 2, and VIP plus coins in Smule and StarMaker.'
 ---
 
 ## How we ranked them

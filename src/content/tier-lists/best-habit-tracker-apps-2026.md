@@ -3,12 +3,10 @@ title: Best Habit Tracker Apps 2026
 seoTitle: 'Best Habit Tracker Apps 2026: Ranked by Price & Widgets'
 h1: Best Habit Tracker Apps 2026
 description: Eight iPhone habit tracker apps ranked by price, ads, widgets and free tier, with honest cons for each. Prices checked December 5, 2026.
-intro: 'A habit tracker has one job: make checking off a habit take two seconds. Widgets matter because they let you do it without opening the app. Price matters because many trackers cap free habits and then ask for a subscription.
+intro: 'A habit tracker has one job: make checking off a habit take two seconds. A widget lets you do that without opening the app. Many trackers cap free habits and then ask for a subscription, so price matters as much as looks.
 
 
-  **Short version:** Streaks is our S pick. It costs $5.99 once, has no ads and no in-app purchases listed, and supports interactive widgets. HabitKit and Habit Tracker by InnerGrow are the best alternatives if you want a free start.
-
-  '
+  Streaks costs $5.99 once, shows no ads, lists no in-app purchases and has interactive widgets. If you want a free start instead, try HabitKit or Habit Tracker by InnerGrow.'
 category: Productivity
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
@@ -17,7 +15,7 @@ keyLabel: Widgets
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: The one to buy
   apps:
   - name: Streaks
     appId: 963034692
@@ -27,7 +25,7 @@ tiers:
     ads: None (the page says it has no ads and does not track you)
     key: Interactive Home and Lock Screen widgets, Watch complications
     bestFor: Apple users who want a one-time price and a fast daily check-off
-    verdict: A one-time $5.99 beats a yearly plan on almost every other app here. No ads, no account and iCloud sync. The 24-habit cap sounds limiting but is plenty for most people. The ceiling is the lack of a free trial.
+    verdict: $5.99 once beats the yearly plans of almost every other app here. No ads, no account, iCloud sync. The 24-habit cap sounds tight but is plenty for most people. There's no free trial.
     pros:
     - $5.99 once, no subscription
     - Interactive widgets, Lock Screen widgets and Watch complications
@@ -47,17 +45,17 @@ tiers:
       value: iOS 17.6 or later
     rank: 1
 - tier: A
-  label: Great picks
+  label: Free starts
   apps:
   - name: HabitKit
     appId: 6443918070
     platforms: iPhone (listing says Only for iPhone)
-    price: $11.99 plan listed (likely yearly); lifetime $29.99 listed
-    freeTier: A few habits with streaks, calendar, notes and reminders. Exact count Not stated.
+    price: $11.99 plan listed, period not labeled; lifetime $29.99 listed
+    freeTier: A few habits with streaks, calendar, notes and reminders. The page gives no count.
     ads: None (the description says no ads)
     key: Small, medium and multi-habit widgets (Pro)
     bestFor: People who like a clean tile-grid view of their progress
-    verdict: Simple and good-looking. The grid view is what people remember. The big catch is that widgets are a Pro feature, which defeats half the point of a free trial. Lifetime at $29.99 is fair.
+    verdict: Simple and good-looking, and the grid view is what people remember. Widgets are Pro, though, which defeats half the point of a free trial. Lifetime at $29.99 is fair.
     pros:
     - No ads, no account, works offline
     - Lifetime option listed at $29.99
@@ -66,7 +64,7 @@ tiers:
     - Widgets need Pro
     - Ten Pro prices listed ($0.99 to $59.99) with no labels
     - iPhone only
-    - Free habit count not stated
+    - Free habit count isn't given
     notFor: you want free widgets or an iPad version
     facts:
     - label: Rating
@@ -82,7 +80,7 @@ tiers:
     ads: Not stated
     key: Home Screen and Lock Screen widgets
     bestFor: People who want Apple Health sync and a low yearly price
-    verdict: 'The cheapest yearly plan in this list at $7.99, with 149.5K ratings behind it. The feature list is long: Health sync, mood tracking, groups, reports. Some reviewers report widget glitches, and the release notes themselves tell users to restart the phone if a widget fails.'
+    verdict: 'The cheapest yearly plan in the list at $7.99, with 149.5K ratings. Long feature list: Health sync, mood tracking, groups, reports. Some reviewers report widget glitches, and the release notes tell users to restart the phone if one fails.'
     pros:
     - $7.99 yearly plan listed
     - Apple Health sync for water, steps, sleep and more
@@ -106,7 +104,7 @@ tiers:
     ads: Not stated
     key: Today's Habits and Consistency Grid widgets
     bestFor: Power users who want integrations like Strava and Apple Health
-    verdict: The deepest tool here, with timers, challenges and an AI assistant. The pricing is split into Plus and Pro, and the free habit limit is hard to pin down. A 4.59 rating is the second lowest in the list.
+    verdict: The deepest tool here, with timers, challenges and an AI assistant. Pricing splits into Plus and Pro, and the free habit limit is hard to pin down. Its 4.59 rating is the second lowest in the list.
     pros:
     - Medium and large widgets plus a 12-month grid
     - Logs automatically from Apple Health, Strava and Screen Time
@@ -124,17 +122,17 @@ tiers:
       value: $119.99 and $59.99 entries listed
     rank: 4
 - tier: B
-  label: Good, with trade-offs
+  label: Different idea of a habit
   apps:
   - name: Way of Life
     appId: 393159800
     platforms: iPhone
     price: $29.99 plan listed (appears seven times; billing period Not stated)
-    freeTier: Limited. Premium unlocks unlimited habits; free count Not stated.
+    freeTier: Limited. Premium unlocks unlimited habits; the page gives no count.
     ads: None mentioned
     key: Widgets plus Siri and Shortcuts
     bestFor: Quitting bad habits with red-chain streaks
-    verdict: Built around chains and a scoreboard, with a strong bad-habit angle. Widgets had gone missing in the past and came back with iOS 17. The listing is unclear on billing.
+    verdict: Built around chains and a scoreboard, with a strong bad-habit angle. Widgets disappeared once and came back with iOS 17. Billing is unclear on the listing.
     pros:
     - Good for tracking bad habits
     - Exports to CSV, Excel and JSON
@@ -142,7 +140,7 @@ tiers:
     cons:
     - Premium prices unlabeled
     - Requires iOS 17.6 or later
-    - Free habit count not stated
+    - Free habit count isn't given
     notFor: you need Android or an iPad layout
     facts:
     - label: Rating
@@ -153,12 +151,12 @@ tiers:
   - name: Finch
     appId: 1528595748
     platforms: iPhone, iPad, Apple Vision
-    price: $69.99 plan listed (likely yearly); entries range from $5.99 to $69.99
-    freeTier: Free with in-app purchases. Specific limits Not stated.
+    price: $69.99 plan listed, period not labeled; entries range from $5.99 to $69.99
+    freeTier: Free with in-app purchases. The page gives no limits.
     ads: None mentioned
     key: Not stated (no widgets in the description)
     bestFor: People who need gentle motivation more than strict tracking
-    verdict: A pet that grows when you do self-care. It is mood journal first and habit tracker second. 783K ratings at 4.95 shows people love it. Skip it if you want hard numbers and widgets.
+    verdict: A pet grows when you look after yourself. It's a mood journal first and a habit tracker second. 783K ratings at 4.95 show people love it. Skip it if you want hard numbers and widgets.
     pros:
     - 4.95 rating from 783K ratings
     - Guided breathing and journaling included
@@ -181,11 +179,11 @@ tiers:
     appId: 983826477
     platforms: iPhone, iPad, Apple Watch, Apple Vision
     price: $79.99/year listed (Premium 1 Year); entries from $19.99 to $79.99
-    freeTier: Limited. Unlimited habits and challenges are Premium. Exact count Not stated.
+    freeTier: Limited. Unlimited habits and challenges are Premium. The page gives no count.
     ads: Not stated (page includes an AdChoices link)
     key: Widgets mentioned only in reviews
     bestFor: People who want programs, challenges and articles
-    verdict: At $79.99 for a year it is the dearest habit tracker here. The 4.6 rating is middling. It has programs and challenges, but you are paying for content, not for a better checkbox.
+    verdict: $79.99 a year makes it the dearest tracker here, with a middling 4.6 rating. You get programs and challenges, so you're paying for content, not a better checkbox.
     pros:
     - Programs, challenges and daily tips
     - Apple Watch support
@@ -205,11 +203,11 @@ tiers:
     appId: 1203637303
     platforms: iPhone, Apple Watch, Apple Vision
     price: $39.99 to $59.99 plans listed; yearly term Not stated
-    freeTier: Free to download. Limits Not stated; a reviewer reports a cap on adding evening routine changes.
+    freeTier: Free to download. The page gives no limits; a reviewer reports a cap on adding evening routine changes.
     ads: None mentioned
     key: Motivation widget mentioned in release notes
     bestFor: Morning and evening routines with coaching
-    verdict: A coaching app more than a tracker. It leans on journeys, journaling and routines. With a 4.42 rating, the lowest here, and an iPhone-only listing, it is a niche pick.
+    verdict: 'Closer to a coaching app than a tracker: journeys, journaling and routines. Lowest rating here at 4.42 and iPhone only.'
     pros:
     - Guided morning and evening routines
     - Journaling, breathing and short workouts
@@ -253,7 +251,7 @@ faq:
 5. **Beginner friendliness.** How fast you can set up and check off a habit.
 6. **Ratings.** A minor signal only.
 
-Prices come from US App Store listings and were checked on December 5, 2026. Apple does not label most subscription entries, so we mark likely yearly plans.
+Prices come from US App Store listings and were checked on December 5, 2026. Apple doesn't label most subscription entries, so we only call a plan yearly where the listing does.
 
 These apps were not hands-on tested for this list; the ranking comes from App Store listings, developer pages and published prices.
 

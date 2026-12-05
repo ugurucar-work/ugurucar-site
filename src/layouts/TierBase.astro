@@ -7,7 +7,8 @@ import '@fontsource/inter/700.css';
 import '../styles/global.css';
 import { TL_NAME, TL_ORIGIN, tlHref, tlUrl, CATS, catSlug, catOrder } from '../lib/tierlist';
 import { getCollection } from 'astro:content';
-const usedCats = [...new Set((await getCollection('tierlists', ({ data }) => !data.draft)).map((l) => l.data.category))].sort((a, b) => catOrder(a) - catOrder(b));
+const lists = (await getCollection('tierlists', ({ data }) => !data.draft)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const usedCats = [...new Set(lists.map((l) => l.data.category))].sort((a, b) => catOrder(a) - catOrder(b));
 interface Props { title?: string; description: string; image?: string; jsonld?: object[]; modified?: string; published?: string; noindex?: boolean; }
 const { title, description, image = '/og/tier-list.jpg', jsonld = [], modified, published, noindex = false } = Astro.props;
 const fullTitle = title ?? `${TL_NAME}: Ranked Guides to the Best Apps`;
@@ -23,7 +24,7 @@ const ogImage = TL_ORIGIN + image;
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   <meta name="robots" content={noindex ? "noindex" : "index, follow, max-image-preview:large"} />
-  <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
+  <link rel="icon" href="/tl/favicon.svg?v=1" type="image/svg+xml" />
   <meta name="theme-color" content="#ffffff" />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
@@ -46,21 +47,20 @@ const ogImage = TL_ORIGIN + image;
 <body>
   <header class="tl-header">
     <div class="wrap bar">
-      <a href={tlHref('/')} class="brand"><span class="chip">S</span><b>{TL_NAME}</b></a>
+      <a href={tlHref('/')} class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#111"/><rect x="6" y="7" width="20" height="4.5" rx="1.5" fill="#ff5a1f"/><rect x="6" y="13.75" width="14" height="4.5" rx="1.5" fill="#ff8c42"/><rect x="6" y="20.5" width="8" height="4.5" rx="1.5" fill="#f2b705"/></svg><span class="wm">app<b>review</b></span></a>
       <nav><a href={tlHref('/')}>All lists</a><a href={tlHref('/about/')}>How we rank</a></nav>
     </div>
+    <nav class="cats" aria-label="Categories"><div class="wrap catrow">
+      {usedCats.map((c) => <a href={tlHref(`/category/${catSlug(c)}/`)} class={Astro.url.pathname.includes(`/category/${catSlug(c)}/`) ? 'on' : ''}>{c}</a>)}
+    </div></nav>
   </header>
   <main><slot /></main>
   <footer class="tl-footer">
     <div class="wrap fgrid">
       <div class="fabout">
-        <a href={tlHref('/')} class="brand"><span class="chip">S</span><b>{TL_NAME}</b></a>
+        <a href={tlHref('/')} class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#111"/><rect x="6" y="7" width="20" height="4.5" rx="1.5" fill="#ff5a1f"/><rect x="6" y="13.75" width="14" height="4.5" rx="1.5" fill="#ff8c42"/><rect x="6" y="20.5" width="8" height="4.5" rx="1.5" fill="#f2b705"/></svg><span class="wm">app<b>review</b></span></a>
         <p>Ranked S to C guides to the best apps. Same criteria for every app, prices checked on the App Store and dated on every page. No app pays to be listed or ranked.</p>
       </div>
-      <nav class="fcol" aria-label="Categories">
-        <h2>Categories</h2>
-        {usedCats.map((c) => <a href={tlHref(`/category/${catSlug(c)}/`)}>{c}</a>)}
-      </nav>
       <nav class="fcol" aria-label="Site">
         <h2>Site</h2>
         <a href={tlHref('/')}>All tier lists</a>
@@ -75,6 +75,14 @@ const ogImage = TL_ORIGIN + image;
         <p class="small">We don't sell rankings or placements.</p>
       </div>
     </div>
+    <nav class="wrap fdir" aria-label="All categories">
+      {usedCats.map((c) => (
+        <div class="fcat">
+          <h2><a href={tlHref(`/category/${catSlug(c)}/`)}>{c}</a></h2>
+          {lists.filter((l) => l.data.category === c).map((l) => <a href={tlHref(`/${l.id}/`)}>{l.data.title.replace(/ 2026$/, '')}</a>)}
+        </div>
+      ))}
+    </nav>
     <div class="wrap fbottom">© {new Date().getFullYear()} {TL_NAME} · Prices in USD from the US App Store · App names and icons belong to their owners.</div>
   </footer>
 </body>
@@ -103,7 +111,7 @@ const ogImage = TL_ORIGIN + image;
   nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
   nav a:hover { color: var(--fg); }
   .tl-footer { border-top: 3px solid var(--fg); margin-top: 96px; padding: 40px 0 24px; color: var(--muted); font-size: 14px; background: var(--bg-2); }
-  .fgrid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 32px; }
+  .fgrid { display: grid; grid-template-columns: 2fr 1fr 1.4fr; gap: 32px; }
   @media (max-width: 760px) { .fgrid { grid-template-columns: 1fr 1fr; } .fabout { grid-column: 1 / -1; } }
   .fabout p { margin: 12px 0 0; max-width: 360px; line-height: 1.55; }
   .fcol { display: grid; align-content: start; gap: 7px; }
@@ -112,5 +120,17 @@ const ogImage = TL_ORIGIN + image;
   .fcol p { margin: 0; line-height: 1.5; }
   .fcol .mail { color: var(--accent); font-weight: 700; }
   .small { font-size: 12px; }
+  .mark { width: 30px; height: 30px; }
+  .wm { font-weight: 500; font-size: 19px; letter-spacing: -0.03em; color: var(--fg); }
+  .wm b { font-weight: 800; color: var(--accent); }
+  .cats { border-top: 1px solid var(--line); }
+  .catrow { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; height: 40px; align-items: center; }
+  .catrow a { white-space: nowrap; font-size: 13.5px; font-weight: 600; color: var(--fg-2); padding: 6px 10px; border-radius: 4px; }
+  .catrow a:hover, .catrow a.on { background: var(--accent-bg); color: var(--accent); }
+  .fdir { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 28px 24px; margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .fcat { display: grid; align-content: start; gap: 5px; font-size: 13px; }
+  .fcat h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 4px; }
+  .fcat h2 a { color: var(--fg); }
+  .fcat a { color: var(--fg-2); text-decoration: none; } .fcat a:hover { color: var(--accent); }
   .fbottom { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; font-size: 12px; }
 </style>

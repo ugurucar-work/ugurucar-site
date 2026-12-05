@@ -6,7 +6,7 @@ description: Eight guitar learning apps ranked by what you can actually use for 
 intro: 'Almost every guitar app on the App Store says "Free" and then asks for $60 to $180 a year. The word only covers the download. What matters is how much you can learn before the paywall, and whether ads or a daily timer get in the way.
 
 
-  **Short version:** JustinGuitar is the pick if you want a real beginner course without paying, though the best free part lives on the developer''s website, not in the app. Ultimate Guitar is the best free choice for playing songs from tabs. Yousician gives free practice with feedback, but only in short daily sessions.
+  Here is the odd part: the best free guitar teaching on this list is not in an app at all. JustinGuitar''s full course sits free on the developer''s website, and the app is the paid extra. For songs from tabs, Ultimate Guitar is free enough. Yousician listens to you for free, in short daily sessions.
 
   '
 category: Guitar
@@ -17,23 +17,23 @@ keyLabel: Free lessons
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Learn here first
   apps:
   - name: JustinGuitar
     appId: 1176125504
     platforms: iPhone, iPad
     price: $64.99/year (Full Access, 1 Year)
-    freeTier: The full beginner-to-advanced course (Grades 1 to 7) is free on the developer's website, per a published review. The app is free to download, but its listing does not say which lessons are free.
+    freeTier: The full beginner-to-advanced course (Grades 1 to 7) is free on the developer's website, per a published review. The app is free to download; Apple's page doesn't say which lessons are free.
     ads: Not stated
     key: Full course free on the website; app lessons are mostly paid
     bestFor: Beginners who want a complete, structured course and do not want to pay
-    verdict: No other guitar app has this much free teaching behind it. The App Store listing shows 210 video lessons and a 10-minute daily practice routine, and a published review says the website course costs nothing. The catch is that the app itself is a paid product. Use the free site to learn, and pay for the app only if you want the song player and tracking.
+    verdict: Behind the app sit 210 video lessons and a 10-minute daily practice routine, and a published review says the website course costs nothing. The app itself is the paid part. Learn from the free site; buy the app only if you want the song player and progress tracking.
     pros:
     - Full beginner course is free on the website, according to a published review
     - Listing shows 210 video lessons (36+ hours) and 1,500+ songs
     - Highest rating of the eight apps (4.83 from about 27,800 ratings, US)
     cons:
-    - The listing does not say which lessons in the app are free
+    - Apple's page doesn't say which lessons in the app are free
     - App plans range up to $129.99/year for Unlimited Access
     - No feedback on your playing unless you pay for a separate teacher service
     - Some reviewers find the lessons slow
@@ -47,7 +47,7 @@ tiers:
       value: $8.99 (Full Access 1 Month)
     rank: 1
 - tier: A
-  label: Great free value
+  label: Free and useful
   apps:
   - name: Ultimate Guitar
     appId: 357828853
@@ -57,7 +57,7 @@ tiers:
     ads: Yes, in the free version
     key: Free tabs for songs; lessons cost $0.99 each or come with the subscription
     bestFor: Learning songs from tabs and chords for free
-    verdict: This is a tab library first and a teacher second. The free version covers most of what a hobbyist needs to look up a song. Guitar lessons 1 to 5 are sold at $0.99 each, which is cheap but not free. Expect ads.
+    verdict: A tab library that happens to teach. Looking up a song is free and covers most of what a hobbyist needs. Guitar lessons 1 to 5 cost $0.99 each, cheap but not free, and ads are part of the deal.
     pros:
     - Large free tab and chord library
     - Lowest yearly price of the paid plans in this list at $59.99
@@ -77,11 +77,11 @@ tiers:
     appId: 959883039
     platforms: iPhone, iPad
     price: $119.99/year (One Instrument Yearly); Premium Plus up to $179.99/year
-    freeTier: A limited amount of daily play with real-time feedback. The listing does not state the limit; third-party guides say it is short.
+    freeTier: A limited amount of daily play with real-time feedback. The listing gives no limit; third-party guides say it is short.
     ads: Yes, in the free version
     key: Limited daily free play, with feedback
     bestFor: Short daily practice sessions with a scoreboard
-    verdict: Yousician is one of the few apps that listens through the microphone and scores you for free. The daily cap is the price of that. The listing says it contains advertising, and the full lesson path and song library need a subscription.
+    verdict: It listens through the microphone and scores you without charging, which few apps here do. The cost is a daily cap and ads. The full lesson path and song library need a subscription.
     pros:
     - Listens to your playing and gives instant feedback
     - Also teaches bass and singing
@@ -98,17 +98,17 @@ tiers:
       value: $19.99 (One Instrument) to $29.99 (Premium Plus)
     rank: 3
 - tier: B
-  label: Free to try, then paid
+  label: A sample, then a bill
   apps:
   - name: Simply Guitar
     appId: 1476695335
     platforms: iPhone, iPad
-    price: $119.99 plan listed (likely yearly); Full Access $19.99 listed (likely monthly)
-    freeTier: Free introductory lessons, per the developer's own page. Guides describe the start of the first beginner course as free. The listing itself does not say.
+    price: $119.99 plan listed; Full Access $19.99 listed
+    freeTier: Free introductory lessons, per the developer's own page. Guides describe the start of the first beginner course as free; the listing is silent.
     ads: Not stated
     key: A few intro lessons
     bestFor: Beginners who like game-style lessons that listen to them
-    verdict: Simply Guitar is polished and has the most ratings of any guided course app here (404.8K, 4.72 US). The free part is only a sample. The developer's FAQ says it does not currently offer a free trial, so check what you get before paying.
+    verdict: Polished, and the most-rated guided course here (404.8K ratings, 4.72 US). The free part is only a sample, and the developer's FAQ says there is no free trial right now, so look at what you get before paying.
     pros:
     - Listens while you play and gives feedback, per the listing
     - Very large user base and an Apple Editors' Choice badge
@@ -132,7 +132,7 @@ tiers:
     ads: Not stated
     key: A rotating selection of free lessons
     bestFor: Sampling a big lesson catalog before paying
-    verdict: The listing claims 11,000+ lessons, but the free slice rotates, so you cannot count on finishing a course. At $179.99 a year it is the most expensive yearly plan among the apps with a free tier.
+    verdict: 11,000+ lessons are claimed, but the free ones rotate, so a course may vanish halfway. At $179.99 a year it is the dearest yearly plan among apps with a free tier.
     pros:
     - Rotating free lessons in the app
     - Large catalog (11,000+ lessons claimed)
@@ -156,7 +156,7 @@ tiers:
     ads: Not stated
     key: Free tools; lessons need a plan after a 7-day trial
     bestFor: A free tuner and metronome plus a one-week trial
-    verdict: The free tools are useful but they are tools, not lessons. The lesson library is the same 10,000+ item catalog Yousician advertises, and the yearly plans run from $129.99 to $199.99.
+    verdict: A tuner and metronome are handy, but they are tools, not lessons. The lessons are the same 10,000+ item catalog Yousician advertises, and yearly plans run $129.99 to $199.99.
     pros:
     - Free tuner and metronome with looping
     - Listens and gives feedback on timing and technique
@@ -173,7 +173,7 @@ tiers:
       value: 7 days, full access
     rank: 6
 - tier: C
-  label: Little or nothing free
+  label: Pay from day one
   apps:
   - name: Fender Play
     appId: 1226057939
@@ -183,14 +183,14 @@ tiers:
     ads: None (the listing says it is free of ads)
     key: 14-day trial only
     bestFor: A clean, ad-free course after you decide to pay
-    verdict: Fender Play is well liked (4.8 from 60.6K US ratings). It still loses points on this list because nothing stays free after two weeks.
+    verdict: People like it (4.8 from 60.6K US ratings). On a list about free, though, it drops because nothing stays free after two weeks.
     pros:
     - Ad-free, per the listing
     - 3,000+ short video lessons claimed
     - Also covers bass and ukulele
     cons:
     - Only a 14-day trial
-    - The listing does not say which price belongs to which plan
+    - Prices are listed without saying which plan each belongs to
     notFor: you want any lessons for free after two weeks
     facts:
     - label: Rating
@@ -206,7 +206,7 @@ tiers:
     ads: Not stated
     key: None; a 7-day trial only
     bestFor: Pulling chords out of YouTube links and audio files
-    verdict: Strum is a chord finder, not a course. It has the lowest yearly price listed here, but nothing is free, and reviewers report weekly charges and trouble cancelling.
+    verdict: A chord finder, not a course. The yearly price is the lowest here, but nothing is free, and reviewers report weekly charges and trouble cancelling.
     pros:
     - Cheapest yearly plan listed in this list at $49.99
     - Chords from a YouTube link or an uploaded audio file
@@ -223,21 +223,21 @@ tiers:
     rank: 8
 faq:
 - q: What is the best free app to learn guitar?
-  a: 'JustinGuitar has the most free teaching: a published review says the full Grade 1 to 7 course is free on the developer''s website. The app''s lessons are mostly paid ($64.99/year).'
+  a: 'JustinGuitar, though the free part is on the developer''s website: a published review says the full Grade 1 to 7 course costs nothing there. The app''s lessons are mostly paid ($64.99/year).'
 - q: Can you learn guitar with a free app only?
-  a: Yes for basics. Free tab libraries and a free website course cover chords and songs. Feedback on your playing is where free options run out.
+  a: For the basics, yes. Free tabs and a free website course cover chords and songs; what free options lack is feedback on your playing.
 - q: Is Yousician free?
-  a: Partly. The free version gives limited daily play with feedback and shows ads. One Instrument costs $119.99/year on the US listing.
+  a: 'Partly: limited daily play with feedback, plus ads. One Instrument costs $119.99/year on the US listing.'
 - q: Is Simply Guitar free?
-  a: Only the intro lessons. The developer's FAQ says it currently offers no free trial. Listed plans reach $119.99 and up.
+  a: Only the intro lessons, and the developer's FAQ says there is no free trial right now. Listed plans start at $119.99.
 - q: Which guitar app has no ads?
-  a: Fender Play's listing says it is free of ads. Yousician and Ultimate Guitar list advertising in the free version.
+  a: Fender Play says it is free of ads. Yousician and Ultimate Guitar both show ads in the free version.
 - q: Which paid guitar app is cheapest per year?
-  a: Of the apps here, Strum at $49.99, Ultimate Guitar at $59.99 and JustinGuitar at $64.99 have the lowest listed yearly plans.
+  a: Strum at $49.99, then Ultimate Guitar at $59.99 and JustinGuitar at $64.99.
 - q: Do any guitar apps have a free trial?
-  a: Fender Play lists 14 days. Gibson lists 7 days of full access. Strum lists a 7-day yearly trial.
+  a: 'Three do: Fender Play for 14 days, Gibson for 7 days of full access, and Strum for 7 days on the yearly plan.'
 - q: Is a tab app enough for a beginner?
-  a: It can work if you already know basic chords. Tabs show where to put your fingers but do not teach technique or check your timing.
+  a: Only if you already know basic chords. Tabs show where your fingers go, not how to play cleanly, and nothing checks your timing.
 ---
 
 ## How we ranked them

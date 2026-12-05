@@ -6,7 +6,7 @@ description: Eight iPhone home workout apps ranked by free tier, ads, yearly pri
 intro: 'Home workout apps range from fully free to over $100 a year. The big questions are how much is really free, whether you need equipment, and whether ads or a paywall get in the way.
 
 
-  **Short version:** Nike Training Club is our S pick. Its listing shows no in-app purchases, and it covers strength, HIIT, yoga and no-equipment workouts. FitOn and Freeletics are the best alternatives if you want more structure.
+  Nike Training Club costs nothing and lists no in-app purchases, yet it still covers strength, HIIT, yoga and no-equipment workouts. That is hard to beat. FitOn and Freeletics are the ones to try if you want more structure.
 
   '
 category: Health & Wellness
@@ -17,7 +17,7 @@ keyLabel: Workouts
 method: research
 tiers:
 - tier: S
-  label: Best overall
+  label: Free and full
   apps:
   - name: Nike Training Club
     appId: 301521403
@@ -27,7 +27,7 @@ tiers:
     ads: None stated (one review says no ads; the page itself does not mention ads)
     key: Workout count Not stated; bodyweight, strength, HIIT, yoga, pilates
     bestFor: Beginners who want a free, no-equipment start
-    verdict: The listing shows no in-app purchases and still offers strength, HIIT, yoga, pilates and multi-week programs. That is rare. Some features vary by region and NTC TV is US-only. Nothing else here matches the price.
+    verdict: No in-app purchases are listed, and you still get strength, HIIT, yoga, pilates and multi-week programs. Some features vary by region, and NTC TV is US-only. No other app here matches the price.
     pros:
     - No in-app purchases listed
     - Home workouts that need little or no equipment
@@ -47,7 +47,7 @@ tiers:
       value: iOS 17.0 or later
     rank: 1
 - tier: A
-  label: Great picks
+  label: Worth your time
   apps:
   - name: FitOn
     appId: 1442473191
@@ -57,7 +57,7 @@ tiers:
     ads: Not stated
     key: Class count Not stated; cardio, strength, HIIT, dance, yoga, Pilates, barre
     bestFor: People who want variety and celebrity-led classes for free
-    verdict: The best free variety after Nike. Dance, barre, Pilates and yoga sit next to HIIT. PRO adds meal plans and offline downloads for around $30 a year. The price list is long with unlabeled entries.
+    verdict: 'Best free variety after Nike: dance, barre, Pilates and yoga sit next to HIIT. PRO adds meal plans and offline downloads for around $30 a year. The price list is long and mostly unlabeled.'
     pros:
     - Free workouts and meditations
     - Cardio, dance, yoga, barre and more
@@ -81,7 +81,7 @@ tiers:
     ads: Not stated
     key: 34 free workouts; hundreds more with Coach
     bestFor: People who want a structured bodyweight plan with an AI coach
-    verdict: A real free tier of 34 bodyweight workouts, plus 30 training plans on the paid side. Billing terms are 3, 6 or 12 months and the listing does not match prices to terms. The 4.64 rating is below most apps here.
+    verdict: 34 bodyweight workouts are free, and 30 training plans sit on the paid side. Terms are 3, 6 or 12 months, but the listing never pairs prices with terms. At 4.64 the rating trails most apps here.
     pros:
     - 34 free HIIT bodyweight workouts
     - AI Coach adjusts to your feedback
@@ -100,7 +100,7 @@ tiers:
       value: $34.99 to $89.99 listed
     rank: 3
 - tier: B
-  label: Good, with trade-offs
+  label: Good, with a catch
   apps:
   - name: Home Workout - No Equipments
     appId: 1313192037
@@ -110,7 +110,7 @@ tiers:
     ads: 'Yes, listed as Contains: Advertising'
     key: 500+ exercises
     bestFor: A bodyweight plan on a phone with chair and stretch routines
-    verdict: A big exercise library with AI-adjusted plans. The listing says Advertising, and the price list spans $9.99 monthly to $69.99 yearly with little explanation. 4.88 from 131.5K ratings is strong.
+    verdict: A big exercise library with plans an AI adjusts. It carries advertising, and prices run from $9.99 monthly to $69.99 yearly with little explanation. The 4.88 from 131.5K ratings is strong.
     pros:
     - 500+ exercises with video
     - Chair exercises, stretching and recovery plans
@@ -134,7 +134,7 @@ tiers:
     ads: Not stated
     key: Thousands of workouts
     bestFor: People who want live and on-demand classes and can pay for them
-    verdict: Top instructors and a 4.92 rating across 820K ratings. No equipment is needed for many classes. But $159 a year is the highest standard yearly price in the list, and the free version is limited.
+    verdict: Famous instructors and a 4.92 across 820K ratings, and many classes need no equipment. The bill is $159 a year, the highest standard yearly price on the list, with a limited free version.
     pros:
     - Thousands of workouts, live and on demand
     - Strength, yoga, HIIT, running, meditation and more
@@ -158,7 +158,7 @@ tiers:
     ads: Not stated
     key: 200+ exercises; 7-minute sessions
     bestFor: Busy people who want short daily sessions
-    verdict: Seven-minute workouts remove the excuse of time. The format is the draw. $79.99 a year for the club is steep, and some workouts are sold as extras at $9.99.
+    verdict: Seven minutes leaves no excuse about time, and that is the whole appeal. The club costs $79.99 a year, which is steep, and some workouts are extras at $9.99.
     pros:
     - Short sessions, no equipment
     - Daily challenge, Apple Watch and Siri support
@@ -175,17 +175,17 @@ tiers:
       value: $9.99 listed
     rank: 6
 - tier: C
-  label: Skip unless it fits
+  label: Only if it matches your goal
   apps:
   - name: HIIT | Down Dog
     appId: 1491068090
     platforms: iPhone, iPad
-    price: $99.99 plan listed (likely yearly); $12.99 plan also listed (likely monthly)
+    price: $99.99 plan listed; $12.99 plan also listed
     freeTier: Not stated
     ads: None mentioned
     key: 1000+ exercises; workouts built each time
     bestFor: People who want a new HIIT session every time
-    verdict: A generator that builds a fresh HIIT workout, with 4 levels per body area. It scores 4.89, but the listing does not say what is free and the yearly price is near $100.
+    verdict: It builds a fresh HIIT workout every time, with 4 levels per body area. The 4.89 rating is excellent, but Apple's page doesn't say what is free and the price is near $100.
     pros:
     - New workout every time
     - Beginner Level 0 with HD videos
@@ -209,7 +209,7 @@ tiers:
     ads: None mentioned
     key: 1000+ exercises
     bestFor: Lifters who want AI workouts, with or without a gym
-    verdict: A strength tool first. Home training with no equipment is supported but not the main focus. $79.99 a year is steep for bodyweight use, and legacy prices add confusion.
+    verdict: Built for lifting. Home training without equipment works but is not the focus, and $79.99 a year is steep for bodyweight use. Legacy prices add some confusion.
     pros:
     - AI-generated strength workouts
     - 1000+ exercises with multi-angle video
@@ -228,21 +228,21 @@ tiers:
     rank: 8
 faq:
 - q: What is the best free home workout app?
-  a: Nike Training Club is free with no in-app purchases listed. FitOn offers free workout videos too.
+  a: Nike Training Club, which lists no in-app purchases. FitOn also has free workout videos.
 - q: What is the best home workout app with no equipment?
-  a: Nike Training Club, Freeletics (34 free bodyweight workouts) and Seven all advertise no-equipment workouts.
+  a: Nike Training Club, Freeletics (34 free bodyweight workouts) and Seven all advertise it.
 - q: How much do home workout apps cost per year?
-  a: From free (Nike) to $23.99 (Home Workout - No Equipments annual), $29.99 (FitOn), $79.99 (Seven, Fitbod) and $159 (Peloton).
+  a: 'Anywhere from free (Nike) to $159 (Peloton). In between: $23.99 for Home Workout - No Equipments, $29.99 for FitOn and $79.99 for Seven and Fitbod.'
 - q: Which home workout app has no ads?
-  a: 'Nike Training Club and most listed apps do not mention ads. Home Workout - No Equipments is labeled Contains: Advertising.'
+  a: 'Nike Training Club and most of the others mention none. Home Workout - No Equipments is labeled Contains: Advertising.'
 - q: Is there a home workout app for 7-minute workouts?
-  a: Seven offers 7-minute sessions, with a $79.99 annual club.
+  a: Seven, at $79.99 a year for the club.
 - q: Which home workout app is best for beginners?
-  a: Nike Training Club, and Down Dog HIIT has a Level 0 beginner option.
+  a: Nike Training Club. Down Dog HIIT also has a Level 0 for beginners.
 - q: Does Freeletics have a free version?
-  a: Yes. The listing says the free version has 34 HIIT bodyweight workouts and 100+ exercises.
+  a: 'Yes: 34 HIIT bodyweight workouts and 100+ exercises.'
 - q: Do home workout apps work with Apple Watch?
-  a: Nike, FitOn, Freeletics, Peloton, Seven, Fitbod and Home Workout - No Equipments list Apple Watch support.
+  a: 'Seven of them do: Nike, FitOn, Freeletics, Peloton, Seven, Fitbod and Home Workout - No Equipments.'
 ---
 
 ## How we ranked them
