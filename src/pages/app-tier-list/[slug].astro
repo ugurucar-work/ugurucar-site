@@ -95,7 +95,7 @@ const jsonld = [
             <div><h3>Pros</h3><ul>{a.pros.map((p) => <li>{p}</li>)}</ul></div>
             <div><h3>Cons</h3><ul class="cons">{a.cons.map((p) => <li>{p}</li>)}</ul></div>
           </div>
-          {a.notFor && <p class="notfor"><strong>Not for:</strong> {a.notFor}</p>}
+          {a.notFor && <p class="notfor"><strong>Skip it if</strong> {a.notFor}</p>}
           {a.url && <p class="cta"><a class="btn" href={a.url}>Get {a.name} on the App Store</a></p>}
           {a.compareUrl && (
             <p class="cmp">Head-to-head: {Object.entries(compare).map(([n, s], i) => <>{i > 0 && ' · '}<a href={`${a.compareUrl}${s}/`}>{a.name} vs {n}</a></>)} · <a href={a.compareUrl}>all comparisons</a></p>
