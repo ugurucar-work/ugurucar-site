@@ -1,0 +1,15 @@
+---
+import TierBase from '../../layouts/TierBase.astro';
+import { tlHref } from '../../lib/tierlist';
+---
+<TierBase title="Page not found | App Tier List" description="This page does not exist. Browse all app tier lists." noindex>
+  <section class="wrap nf">
+    <p class="code">404</p>
+    <h1 class="display">That list isn't here.</h1>
+    <p>It may have moved or never existed. Try the <a href={tlHref('/')}>latest tier lists</a> or <a href={tlHref('/about/')}>how we rank</a>.</p>
+  </section>
+</TierBase>
+<style>
+  .nf { padding: 96px 20px; max-width: 720px; } .code { color: var(--accent); font-weight: 800; font-size: 18px; margin: 0; }
+  h1 { font-size: clamp(36px, 6vw, 60px); margin: 8px 0 16px; } a { color: var(--accent); }
+</style>

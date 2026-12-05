@@ -28,6 +28,7 @@ const jsonld = [
     <p class="lead">{description}</p>
   </section>
   <section class="wrap grid">{lists.map((l) => <ListCard list={l} />)}</section>
+  {info?.related?.length ? <p class="wrap rel">Related: {info.related.map((c, i) => <>{i > 0 && ' · '}<a href={tlHref(`/category/${catSlug(c)}/`)}>{c}</a></>)}</p> : null}
   {info?.faq.length ? (
     <section class="wrap faq">
       <h2>Questions</h2>
@@ -41,5 +42,6 @@ const jsonld = [
   h1 { font-size: clamp(40px, 7vw, 76px); margin: 12px 0 12px; }
   .lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px 28px; }
+  .rel { margin-top: 40px; color: var(--muted); } .rel a { color: var(--accent); }
   .faq { max-width: 760px; margin-top: 56px; } .faq h2 { font-size: 26px; } .qa { border-top: 1px solid var(--line); padding: 10px 0; } .qa h3 { font-size: 18px; margin: 6px 0; } .qa p { margin: 0; color: var(--fg-2); }
 </style>

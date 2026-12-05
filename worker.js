@@ -22,7 +22,10 @@ export default {
         return Response.redirect(url.toString(), 301);
       }
       if (!SHARED.test(url.pathname)) url.pathname = TL_DIR + url.pathname;
-      return env.ASSETS.fetch(new Request(url.toString(), request));
+      const res = await env.ASSETS.fetch(new Request(url.toString(), request));
+      if (res.status !== 404) return res;
+      const nf = await env.ASSETS.fetch(new Request(new URL(TL_DIR + '/404/', url).toString()));
+      return new Response(nf.body, { status: 404, headers: nf.headers });
     }
     // the tier lists live on their own subdomain
     if (url.pathname === TL_DIR || url.pathname.startsWith(TL_DIR + '/')) {

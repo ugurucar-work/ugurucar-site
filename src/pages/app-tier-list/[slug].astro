@@ -1,7 +1,7 @@
 ---
 import TierBase from '../../layouts/TierBase.astro';
 import { getCollection, render } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref, catSlug, iconFor, LALAMI_SHOTS, ogFor } from '../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug, iconFor, LALAMI_SHOTS, ogFor, CATS } from '../../lib/tierlist';
 import ListCard from '../../components/tl/ListCard.astro';
 export async function getStaticPaths() {
   const lists = await getCollection('tierlists', ({ data }) => !data.draft);
@@ -23,7 +23,7 @@ const compare: Record<string, string> = {
   Yousician: 'lalami-vs-yousician', 'Simply Sing': 'lalami-vs-simply-sing', Smule: 'lalami-vs-smule',
   'Sing Sharp': 'lalami-vs-sing-sharp', "Erol Singer's Studio": 'lalami-vs-erol-singers-studio', Vocalista: 'lalami-vs-vocalista',
 };
-const author = { '@type': 'Person', name: 'Uğur Uçar' };
+const author = { '@type': 'Person', name: 'Uğur Uçar', url: TL_ORIGIN + '/about/', sameAs: ['https://www.linkedin.com/in/ucarugur/'] };
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description, url,
     image: [TL_ORIGIN + ogFor(list.id), ...LALAMI_SHOTS.map((x) => TL_ORIGIN + x.src)], datePublished: iso(d.pubDate), dateModified: iso(d.updatedDate),
@@ -115,6 +115,9 @@ const jsonld = [
       {d.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}
     </section>
 
+    {CATS[d.category]?.related?.length ? (
+      <nav class="wrap relcats" aria-label="Related categories">Related: {CATS[d.category].related!.map((c, i) => <>{i > 0 && ' · '}<a href={tlHref(`/category/${catSlug(c)}/`)}>{c} apps</a></>)}</nav>
+    ) : null}
     {related.length > 0 && (
       <section class="wrap related" aria-labelledby="more">
         <h2 id="more">More {d.category} tier lists</h2>
@@ -171,6 +174,7 @@ const jsonld = [
   .disclosure { margin-top: 48px; font-size: 15px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
   .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; }
   .related { margin-top: 40px; }
+  .relcats { margin-top: 48px; font-size: 15px; color: var(--muted); } .relcats a { color: var(--accent); }
   .pill img { width: 28px; height: 28px; border-radius: 7px; }
   .tn { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; } .tn img { border-radius: 6px; }
   .aicon { border-radius: 6px; flex: none; }

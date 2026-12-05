@@ -4,12 +4,12 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/inter/700.css';
-import '@fontsource/space-grotesk/500.css';
-import '@fontsource/space-grotesk/700.css';
 import '../styles/global.css';
-import { TL_NAME, TL_ORIGIN, tlHref, tlUrl } from '../lib/tierlist';
-interface Props { title?: string; description: string; image?: string; jsonld?: object[]; modified?: string; published?: string; }
-const { title, description, image = '/og/tier-list.jpg', jsonld = [], modified, published } = Astro.props;
+import { TL_NAME, TL_ORIGIN, tlHref, tlUrl, CATS, catSlug, catOrder } from '../lib/tierlist';
+import { getCollection } from 'astro:content';
+const usedCats = [...new Set((await getCollection('tierlists', ({ data }) => !data.draft)).map((l) => l.data.category))].sort((a, b) => catOrder(a) - catOrder(b));
+interface Props { title?: string; description: string; image?: string; jsonld?: object[]; modified?: string; published?: string; noindex?: boolean; }
+const { title, description, image = '/og/tier-list.jpg', jsonld = [], modified, published, noindex = false } = Astro.props;
 const fullTitle = title ?? `${TL_NAME}: Ranked Guides to the Best Apps`;
 const canonical = tlUrl(Astro.url.pathname);
 const ogImage = TL_ORIGIN + image;
@@ -22,7 +22,7 @@ const ogImage = TL_ORIGIN + image;
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content={noindex ? "noindex" : "index, follow, max-image-preview:large"} />
   <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
   <meta name="theme-color" content="#ffffff" />
   <meta property="og:title" content={fullTitle} />
@@ -39,6 +39,8 @@ const ogImage = TL_ORIGIN + image;
   {modified && <meta property="article:modified_time" content={modified} />}
   <link rel="sitemap" href="/sitemap.xml" />
   <link rel="alternate" type="application/rss+xml" title={TL_NAME} href={TL_ORIGIN + '/rss.xml'} />
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: TL_NAME, url: TL_ORIGIN + '/', email: 'collab@ugurucar.work',
+    founder: { '@type': 'Person', name: 'Uğur Uçar', jobTitle: 'Creative strategist and app marketer', sameAs: ['https://www.linkedin.com/in/ucarugur/', 'https://tiktok.com/@ugurucar.ai', 'https://instagram.com/ugurucar.ai'] } })} />
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
 <body>
@@ -50,7 +52,30 @@ const ogImage = TL_ORIGIN + image;
   </header>
   <main><slot /></main>
   <footer class="tl-footer">
-    <div class="wrap">© {new Date().getFullYear()} {TL_NAME}. Ranked guides to the best apps, updated when prices or features change. <a href={tlHref('/about/')}>How we rank</a></div>
+    <div class="wrap fgrid">
+      <div class="fabout">
+        <a href={tlHref('/')} class="brand"><span class="chip">S</span><b>{TL_NAME}</b></a>
+        <p>Ranked S to C guides to the best apps. Same criteria for every app, prices checked on the App Store and dated on every page. No app pays to be listed or ranked.</p>
+      </div>
+      <nav class="fcol" aria-label="Categories">
+        <h2>Categories</h2>
+        {usedCats.map((c) => <a href={tlHref(`/category/${catSlug(c)}/`)}>{c}</a>)}
+      </nav>
+      <nav class="fcol" aria-label="Site">
+        <h2>Site</h2>
+        <a href={tlHref('/')}>All tier lists</a>
+        <a href={tlHref('/about/')}>How we rank</a>
+        <a href={TL_ORIGIN + '/rss.xml'}>RSS feed</a>
+        <a href={TL_ORIGIN + '/sitemap.xml'}>Sitemap</a>
+      </nav>
+      <div class="fcol">
+        <h2>Contact</h2>
+        <p>Corrections, price changes or an app we should review:</p>
+        <a class="mail" href="mailto:collab@ugurucar.work">collab@ugurucar.work</a>
+        <p class="small">We don't sell rankings or placements.</p>
+      </div>
+    </div>
+    <div class="wrap fbottom">© {new Date().getFullYear()} {TL_NAME} · Prices in USD from the US App Store · App names and icons belong to their owners.</div>
   </footer>
 </body>
 </html>
@@ -77,5 +102,15 @@ const ogImage = TL_ORIGIN + image;
   nav { display: flex; gap: 18px; }
   nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
   nav a:hover { color: var(--fg); }
-  .tl-footer { border-top: 1px solid var(--line); margin-top: 96px; padding: 28px 0; color: var(--muted); font-size: 14px; }
+  .tl-footer { border-top: 3px solid var(--fg); margin-top: 96px; padding: 40px 0 24px; color: var(--muted); font-size: 14px; background: var(--bg-2); }
+  .fgrid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 32px; }
+  @media (max-width: 760px) { .fgrid { grid-template-columns: 1fr 1fr; } .fabout { grid-column: 1 / -1; } }
+  .fabout p { margin: 12px 0 0; max-width: 360px; line-height: 1.55; }
+  .fcol { display: grid; align-content: start; gap: 7px; }
+  .fcol h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--fg); margin: 0 0 4px; }
+  .fcol a { color: var(--fg-2); text-decoration: none; } .fcol a:hover { color: var(--accent); }
+  .fcol p { margin: 0; line-height: 1.5; }
+  .fcol .mail { color: var(--accent); font-weight: 700; }
+  .small { font-size: 12px; }
+  .fbottom { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; font-size: 12px; }
 </style>
