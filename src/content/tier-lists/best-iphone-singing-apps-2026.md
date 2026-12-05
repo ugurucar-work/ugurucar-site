@@ -7,7 +7,7 @@ intro: 'Everything here runs on iPhone. Some apps were made for it; others are p
 
 
   **Short version:** Lalami is the best iPhone singing app: built for iPhone (iOS 18+), with 139 lessons, live pitch and no ads. Vocalista is the best iPhone-only exercise app, and Yousician is best if you also play an instrument.'
-category: Music & Singing
+category: Singing
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

@@ -7,7 +7,7 @@ intro: 'Every singing app says "AI" now. Half the time it means a pitch meter wi
 
 
   **Short version:** Lalami is our top AI vocal coach: it tracks your scores, writes a report after every unit and practice day, and builds your daily plan. Vocalista gives the most detailed voice feedback per exercise.'
-category: Music & Singing
+category: Singing
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

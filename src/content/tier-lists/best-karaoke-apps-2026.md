@@ -9,7 +9,7 @@ intro: 'Karaoke apps look alike in the App Store. The differences show up in the
   **Short version:** KaraFun is the best overall pick for parties and singing at home, with offline songs, real-time scoring and a 4.8 rating. Yokee is the easiest way to sing for free, and Singa gives free users its full catalog with a daily queue limit.
 
   '
-category: Music & Singing
+category: Karaoke
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

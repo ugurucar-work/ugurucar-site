@@ -9,7 +9,7 @@ intro: 'Most piano apps listen to you play and tell you which notes you missed. 
   **Short version:** flowkey is the best overall pick, with free beginner lessons and classical songs, Wait Mode feedback by mic or MIDI, and a 4.7 rating. Simply Piano is the most beginner-friendly alternative, and Piano Marvel has the deepest library for serious students.
 
   '
-category: Music & Singing
+category: Piano
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

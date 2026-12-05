@@ -7,7 +7,7 @@ intro: '"Free" on the App Store usually means free to download, then a paywall o
 
 
   **Short version:** Lalami has the most useful free version for learning to sing: five lessons, daily breathing and warm-up drills, and live pitch on every take, with no ads. Erol Singer''s Studio is the best free exercise app.'
-category: Music & Singing
+category: Singing
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

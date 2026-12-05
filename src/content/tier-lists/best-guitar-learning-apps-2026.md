@@ -9,7 +9,7 @@ intro: 'Guitar apps fall into two camps. Some listen to you play and score every
   **Short version:** Justin Guitar is the best pick for most beginners: a clear method, a cheap yearly plan and the highest rating in this group. Fender Play is the stronger video library, and Yousician is the one to get if you want a game that grades you.
 
   '
-category: Music & Singing
+category: Guitar
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026

@@ -9,7 +9,7 @@ intro: 'Ear training apps are cheap compared with most music apps. Several cost 
   **Short version:** Earpeggio is the best pick for most people: 13 exercise types, free, no ads. Functional Ear Trainer is the best for hearing notes in a key, and Complete Ear Trainer is the best structured course.
 
   '
-category: Music & Singing
+category: Music Tools
 pubDate: '2026-12-05'
 updatedDate: '2026-12-05'
 pricesChecked: December 5, 2026
