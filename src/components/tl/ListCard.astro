@@ -1,5 +1,5 @@
 ---
-import { tlHref, fmtDate, appCount, topApp } from '../../lib/tierlist';
+import { tlHref, fmtDate, appCount, topApp, iconFor } from '../../lib/tierlist';
 interface Props { list: any; size?: 'lead' | 'card' | 'row' }
 const { list, size = 'card' } = Astro.props;
 const d = list.data;
@@ -7,7 +7,7 @@ const d = list.data;
 <a class={`lc ${size}`} href={tlHref(`/${list.id}/`)}>
   <div class="art" aria-hidden="true">
     {d.tiers.map((t: any) => (
-      <div class="r"><span class={`t t${t.tier}`}>{t.tier}</span>{t.apps.slice(0, size === 'lead' ? 4 : 3).map((a: any) => <i>{a.name}</i>)}</div>
+      <div class="r"><span class={`t t${t.tier}`}>{t.tier}</span>{t.apps.slice(0, size === 'lead' ? 4 : 3).map((a: any) => <i>{iconFor(a.name) && <img src={iconFor(a.name)} alt="" width="20" height="20" loading="lazy" />}{a.name}</i>)}</div>
     ))}
   </div>
   <div class="txt">
@@ -25,7 +25,8 @@ const d = list.data;
   .r:first-child { border-top: 0; }
   .t { flex: none; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #0a0a0b; }
   .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
-  i { font-style: normal; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: #1f1f23; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  i img { width: 18px; height: 18px; border-radius: 5px; flex: none; } .lead i img { width: 24px; height: 24px; }
+  i { display: inline-flex; align-items: center; gap: 6px; min-width: 0; font-style: normal; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: #1f1f23; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .kick { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--accent); }
   h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; font-size: 22px; line-height: 1.15; margin: 4px 0 6px; transition: color .2s; }
   p { margin: 0 0 8px; color: #b8b8bf; font-size: 15px; line-height: 1.5; }

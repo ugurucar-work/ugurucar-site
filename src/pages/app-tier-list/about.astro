@@ -1,0 +1,36 @@
+---
+import TierBase from '../../layouts/TierBase.astro';
+import { TL_NAME, TL_ORIGIN, tlHref } from '../../lib/tierlist';
+const description = 'How App Tier List ranks apps: the criteria, where prices and features come from, how often lists are updated and how we disclose apps we built.';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: `How ${TL_NAME} ranks apps`, url: TL_ORIGIN + '/about/', description,
+  author: { '@type': 'Person', name: 'Uğur Uçar', jobTitle: 'Creative strategist and app marketer' } }];
+---
+<TierBase title={`How We Rank Apps | ${TL_NAME}`} description={description} jsonld={jsonld}>
+  <article class="prose">
+    <h1 class="display">How we rank apps</h1>
+    <p>App Tier List ranks apps from S to C so you can pick one in a minute. Each list answers one question, for example "which app helps you learn to sing?", and scores every app on the same written criteria.</p>
+    <h2>The criteria</h2>
+    <ul>
+      <li><strong>Free tier value</strong>: what you can actually use without paying. Free trials do not count.</li>
+      <li><strong>Ads</strong>: whether ads interrupt the app.</li>
+      <li><strong>Price</strong>: the yearly price on the US App Store, with the date it was checked.</li>
+      <li><strong>Core features</strong>: the features that matter for that category, named on each list.</li>
+      <li><strong>Beginner friendliness</strong>: how easy it is to start on day one.</li>
+    </ul>
+    <h2>Where the facts come from</h2>
+    <p>Prices, plans and features come from each app's US App Store listing and its own help pages. Every list shows the date prices were checked. We do not copy star ratings into our rankings, and no app pays to be listed or ranked.</p>
+    <h2>Apps we built</h2>
+    <p>Some lists include an app built by the author of this site, such as Lalami on the singing lists. Those lists say so on the page, rank that app on the same criteria as the others, and list its weaknesses too.</p>
+    <h2>Updates</h2>
+    <p>Lists are re-checked when prices or features change. Each page shows its "Last updated" date.</p>
+    <h2>Who writes the lists</h2>
+    <p>Uğur Uçar, a creative strategist and app marketer who has worked on user acquisition for consumer apps.</p>
+    <p><a href={tlHref('/')}>See all tier lists</a></p>
+  </article>
+</TierBase>
+<style>
+  .prose { max-width: var(--prose); margin: 0 auto; padding: 56px 20px 0; font-size: 18px; line-height: 1.75; color: #dcdce0; }
+  h1 { font-size: clamp(40px, 6vw, 64px); color: var(--fg); margin: 0 0 20px; }
+  h2 { font-family: 'Space Grotesk', sans-serif; color: var(--fg); font-size: 26px; margin: 40px 0 8px; }
+  a { color: var(--accent); }
+</style>

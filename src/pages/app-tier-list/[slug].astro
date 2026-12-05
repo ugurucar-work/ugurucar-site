@@ -1,7 +1,7 @@
 ---
 import TierBase from '../../layouts/TierBase.astro';
 import { getCollection, render } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref, catSlug } from '../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug, iconFor, LALAMI_SHOTS, ogFor } from '../../lib/tierlist';
 import ListCard from '../../components/tl/ListCard.astro';
 export async function getStaticPaths() {
   const lists = await getCollection('tierlists', ({ data }) => !data.draft);
@@ -26,12 +26,12 @@ const compare: Record<string, string> = {
 const author = { '@type': 'Person', name: 'Uğur Uçar' };
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description, url,
-    image: TL_ORIGIN + '/og/tier-list.jpg', datePublished: iso(d.pubDate), dateModified: iso(d.updatedDate),
+    image: [TL_ORIGIN + ogFor(list.id), ...LALAMI_SHOTS.map((x) => TL_ORIGIN + x.src)], datePublished: iso(d.pubDate), dateModified: iso(d.updatedDate),
     author, publisher: { '@type': 'Organization', name: TL_NAME, url: TL_ORIGIN + '/' }, mainEntityOfPage: url },
   { '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, itemListOrder: 'https://schema.org/ItemListOrderAscending',
     numberOfItems: apps.length,
     itemListElement: apps.map((a) => ({ '@type': 'ListItem', position: a.rank, url: `${url}#${slug(a.name)}`,
-      item: { '@type': 'SoftwareApplication', name: a.name, applicationCategory: 'EducationalApplication', operatingSystem: a.platforms, description: a.verdict } })) },
+      item: { '@type': 'SoftwareApplication', name: a.name, image: iconFor(a.name) && TL_ORIGIN + iconFor(a.name), applicationCategory: 'EducationalApplication', operatingSystem: a.platforms, description: a.verdict } })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -40,7 +40,7 @@ const jsonld = [
     { '@type': 'ListItem', position: 3, name: d.title, item: url } ] },
 ];
 ---
-<TierBase title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld}>
+<TierBase title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld} image={ogFor(list.id)} modified={iso(d.updatedDate)} published={iso(d.pubDate)}>
   <article>
     <header class="wrap head">
       <nav class="crumbs" aria-label="Breadcrumb"><a href={tlHref('/')}>{TL_NAME}</a> / <a href={tlHref(`/category/${catSlug(d.category)}/`)}>{d.category}</a></nav>
@@ -55,7 +55,7 @@ const jsonld = [
         {d.tiers.map((t) => (
           <div class="row">
             <div class={`tl t${t.tier}`}><b>{t.tier}</b><small>{t.label}</small></div>
-            <div class="apps">{t.apps.map((a) => <a href={`#${slug(a.name)}`} class="pill"><span>#{a.rank}</span>{a.name}</a>)}</div>
+            <div class="apps">{t.apps.map((a) => <a href={`#${slug(a.name)}`} class="pill">{iconFor(a.name) && <img src={iconFor(a.name)} alt="" width="28" height="28" />}<span>#{a.rank}</span>{a.name}</a>)}</div>
           </div>
         ))}
       </div>
@@ -67,7 +67,7 @@ const jsonld = [
         <table>
           <thead><tr><th>#</th><th>App</th><th>Tier</th><th>Best for</th><th>Yearly price (US)</th><th>Free tier</th><th>Live pitch</th><th>Ads</th></tr></thead>
           <tbody>{apps.map((a) => (
-            <tr><td>{a.rank}</td><td><a href={`#${slug(a.name)}`}>{a.name}</a></td><td><span class={`tag t${a.tier}`}>{a.tier}</span></td><td>{a.bestFor}</td><td>{a.price}</td><td>{a.freeTier}</td><td>{a.livePitch}</td><td>{a.ads ?? 'Not stated'}</td></tr>
+            <tr><td>{a.rank}</td><td><a class="tn" href={`#${slug(a.name)}`}>{iconFor(a.name) && <img src={iconFor(a.name)} alt="" width="24" height="24" loading="lazy" />}{a.name}</a></td><td><span class={`tag t${a.tier}`}>{a.tier}</span></td><td>{a.bestFor}</td><td>{a.price}</td><td>{a.freeTier}</td><td>{a.livePitch}</td><td>{a.ads ?? 'Not stated'}</td></tr>
           ))}</tbody>
         </table>
       </div>
@@ -76,9 +76,12 @@ const jsonld = [
     <section class="wrap apps-list">
       {apps.map((a) => (
         <section id={slug(a.name)} class={`app ${a.tier === 'S' ? 'star' : ''}`}>
-          <div class="ah"><span class={`tag big t${a.tier}`}>{a.tier}</span><h2>{a.rank}. {a.name}</h2></div>
+          <div class="ah"><span class={`tag big t${a.tier}`}>{a.tier}</span>{iconFor(a.name) && <img class="aicon" src={iconFor(a.name)} alt={`${a.name} app icon`} width="56" height="56" loading="lazy" />}<h2>{a.rank}. {a.name}</h2></div>
           <p class="best"><strong>Best for:</strong> {a.bestFor}</p>
           <p class="verdict">{a.verdict}</p>
+          {a.name === 'Lalami' && (
+            <div class="shots">{LALAMI_SHOTS.map((x) => <figure><img src={x.src} alt={x.alt} width="413" height="900" loading="lazy" decoding="async" /></figure>)}</div>
+          )}
           <dl class="facts">
             <div><dt>Price</dt><dd>{a.price}</dd></div>
             <div><dt>Free tier</dt><dd>{a.freeTier}</dd></div>
@@ -166,6 +169,12 @@ const jsonld = [
   .disclosure { margin-top: 48px; font-size: 15px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
   .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; }
   .related { margin-top: 40px; }
+  .pill img { width: 28px; height: 28px; border-radius: 7px; }
+  .tn { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; } .tn img { border-radius: 6px; }
+  .aicon { border-radius: 13px; flex: none; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 0 12px; scroll-snap-type: x mandatory; }
+  .shots figure { margin: 0; flex: 0 0 150px; scroll-snap-align: start; }
+  .shots img { width: 150px; height: auto; border-radius: 16px; border: 1px solid var(--line); }
   .qa { border-top: 1px solid var(--line); padding: 8px 0; }
   .qa h3 { font-size: 19px; color: var(--fg); margin: 12px 0 6px; }
   .qa p { margin: 0 0 12px; }
