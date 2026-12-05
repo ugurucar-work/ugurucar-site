@@ -19,17 +19,17 @@ const d = list.data;
 </a>
 <style>
   .lc { display: grid; gap: 14px; text-decoration: none; color: var(--fg); }
-  .lc:hover h3 { color: #ff8a8a; }
-  .art { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg-2); }
+  .lc:hover h3 { color: var(--accent); }
+  .art { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--bg-2); }
   .r { display: flex; align-items: center; gap: 6px; border-top: 1px solid var(--line); padding: 6px; min-width: 0; }
   .r:first-child { border-top: 0; }
-  .t { flex: none; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #0a0a0b; }
-  .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
+  .t { flex: none; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #fff; }
+  .tS { background: var(--tS); } .tA { background: var(--tA); } .tB { background: var(--tB); } .tC { background: var(--tC); }
   i img { width: 18px; height: 18px; border-radius: 5px; flex: none; } .lead i img { width: 24px; height: 24px; }
-  i { display: inline-flex; align-items: center; gap: 6px; min-width: 0; font-style: normal; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: #1f1f23; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  i { display: inline-flex; align-items: center; gap: 6px; min-width: 0; font-style: normal; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: var(--chip); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .kick { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--accent); }
-  h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; font-size: 22px; line-height: 1.15; margin: 4px 0 6px; transition: color .2s; }
-  p { margin: 0 0 8px; color: #b8b8bf; font-size: 15px; line-height: 1.5; }
+  h3 { letter-spacing: -0.02em; font-size: 22px; line-height: 1.15; margin: 4px 0 6px; transition: color .2s; }
+  p { margin: 0 0 8px; color: var(--fg-2); font-size: 15px; line-height: 1.5; }
   .meta { font-size: 12px; color: var(--muted); }
   .lead h3 { font-size: clamp(30px, 4vw, 44px); line-height: 1.05; }
   .lead p { font-size: 17px; }

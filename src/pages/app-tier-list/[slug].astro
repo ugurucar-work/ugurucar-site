@@ -31,7 +31,7 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, itemListOrder: 'https://schema.org/ItemListOrderAscending',
     numberOfItems: apps.length,
     itemListElement: apps.map((a) => ({ '@type': 'ListItem', position: a.rank, url: `${url}#${slug(a.name)}`,
-      item: { '@type': 'SoftwareApplication', name: a.name, image: iconFor(a.name) && TL_ORIGIN + iconFor(a.name), applicationCategory: 'EducationalApplication', operatingSystem: a.platforms, description: a.verdict } })) },
+      item: { '@type': 'SoftwareApplication', name: a.name, image: iconFor(a.name) && TL_ORIGIN + iconFor(a.name), applicationCategory: d.category === 'Health & Wellness' ? 'HealthApplication' : 'EducationalApplication', operatingSystem: a.platforms, description: a.verdict } })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -45,7 +45,7 @@ const jsonld = [
     <header class="wrap head">
       <nav class="crumbs" aria-label="Breadcrumb"><a href={tlHref('/')}>{TL_NAME}</a> / <a href={tlHref(`/category/${catSlug(d.category)}/`)}>{d.category}</a></nav>
       <h1 class="display">{d.h1}</h1>
-      <p class="meta">By Uğur Uçar · <time datetime={iso(d.updatedDate)}>Last updated {fmt(d.updatedDate)}</time> · Prices checked {d.pricesChecked}</p>
+      <p class="meta">By Uğur Uçar · <time datetime={iso(d.updatedDate)}>Last updated {fmt(d.updatedDate)}</time> · Prices checked {d.pricesChecked} · {d.method === 'tested' ? 'Hands-on tested' : 'Research-based ranking'}</p>
       <div class="intro">{intro.map((p) => <p set:html={p} />)}</div>
     </header>
 
@@ -65,9 +65,9 @@ const jsonld = [
       <h2 id="compare">Quick comparison</h2>
       <div class="tablewrap">
         <table>
-          <thead><tr><th>#</th><th>App</th><th>Tier</th><th>Best for</th><th>Yearly price (US)</th><th>Free tier</th><th>Live pitch</th><th>Ads</th></tr></thead>
+          <thead><tr><th>#</th><th>App</th><th>Tier</th><th>Best for</th><th>Yearly price (US)</th><th>Free tier</th><th>{d.keyLabel}</th><th>Ads</th></tr></thead>
           <tbody>{apps.map((a) => (
-            <tr><td>{a.rank}</td><td><a class="tn" href={`#${slug(a.name)}`}>{iconFor(a.name) && <img src={iconFor(a.name)} alt="" width="24" height="24" loading="lazy" />}{a.name}</a></td><td><span class={`tag t${a.tier}`}>{a.tier}</span></td><td>{a.bestFor}</td><td>{a.price}</td><td>{a.freeTier}</td><td>{a.livePitch}</td><td>{a.ads ?? 'Not stated'}</td></tr>
+            <tr><td>{a.rank}</td><td><a class="tn" href={`#${slug(a.name)}`}>{iconFor(a.name) && <img src={iconFor(a.name)} alt="" width="24" height="24" loading="lazy" />}{a.name}</a></td><td><span class={`tag t${a.tier}`}>{a.tier}</span></td><td>{a.bestFor}</td><td>{a.price}</td><td>{a.freeTier}</td><td>{a.key ?? a.livePitch}</td><td>{a.ads ?? 'Not stated'}</td></tr>
           ))}</tbody>
         </table>
       </div>
@@ -86,9 +86,11 @@ const jsonld = [
             <div><dt>Price</dt><dd>{a.price}</dd></div>
             <div><dt>Free tier</dt><dd>{a.freeTier}</dd></div>
             <div><dt>Platforms</dt><dd>{a.platforms}</dd></div>
-            <div><dt>Lessons</dt><dd>{a.lessons}</dd></div>
-            <div><dt>Live pitch</dt><dd>{a.livePitch}</dd></div>
-            <div><dt>AI coaching</dt><dd>{a.ai}</dd></div>
+            {a.lessons && <div><dt>Lessons</dt><dd>{a.lessons}</dd></div>}
+            {a.livePitch && <div><dt>Live pitch</dt><dd>{a.livePitch}</dd></div>}
+            {a.ai && <div><dt>AI coaching</dt><dd>{a.ai}</dd></div>}
+            {!a.livePitch && a.key && <div><dt>{d.keyLabel}</dt><dd>{a.key}</dd></div>}
+            {a.facts?.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
             <div><dt>Ads</dt><dd>{a.ads ?? 'Not stated'}</dd></div>
           </dl>
           <div class="pc">
@@ -126,55 +128,55 @@ const jsonld = [
   .crumbs { font-size: 14px; color: var(--muted); } .crumbs a { color: var(--muted); }
   h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.02; margin: 16px 0 14px; }
   .meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
-  .intro p { font-size: 19px; line-height: 1.65; color: #dcdce0; margin: 0 0 14px; }
+  .intro p { font-size: 19px; line-height: 1.65; color: var(--fg-2); margin: 0 0 14px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  h2 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; font-size: 30px; margin: 56px 0 16px; scroll-margin-top: 80px; }
-  .tiers { margin-top: 32px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  h2 { letter-spacing: -0.02em; font-size: 30px; margin: 56px 0 16px; scroll-margin-top: 80px; }
+  .tiers { margin-top: 32px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
   .row { display: grid; grid-template-columns: 120px 1fr; border-top: 1px solid var(--line); background: var(--bg-2); }
   .row:first-child { border-top: 0; }
-  .tl { display: grid; place-content: center; text-align: center; color: #0a0a0b; padding: 14px 6px; }
-  .tl b { font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1; }
+  .tl { display: grid; place-content: center; text-align: center; color: #fff; padding: 14px 6px; }
+  .tl b { font-size: 40px; line-height: 1; }
   .tl small { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
-  .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
+  .tS { background: var(--tS); } .tA { background: var(--tA); } .tB { background: var(--tB); } .tC { background: var(--tC); }
   .apps { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 14px; }
-  .pill { display: inline-flex; gap: 8px; align-items: center; padding: 10px 16px; border-radius: 12px; background: #1d1d21; border: 1px solid var(--line); text-decoration: none; font-weight: 600; }
+  .pill { display: inline-flex; gap: 8px; align-items: center; padding: 10px 16px; border-radius: 6px; background: var(--bg-2); border: 1px solid var(--line); text-decoration: none; font-weight: 600; }
   .pill span { color: var(--muted); font-weight: 500; font-size: 13px; }
-  .pill:hover { border-color: #52525b; }
-  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
+  .pill:hover { border-color: var(--fg); }
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
   table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 900px; }
   th, td { text-align: left; padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
   th { border-top: 0; background: var(--bg-2); color: var(--muted); font-weight: 600; }
   td a { color: var(--fg); font-weight: 600; }
-  .tag { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; color: #0a0a0b; font-weight: 700; font-size: 13px; }
+  .tag { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; color: #fff; font-weight: 700; font-size: 13px; }
   .tag.big { width: 40px; height: 40px; font-size: 22px; border-radius: 10px; flex: none; }
   .apps-list { max-width: 860px; }
   .app { border-top: 1px solid var(--line); padding: 8px 0 24px; scroll-margin-top: 70px; }
-  .app.star { border: 1px solid rgba(255,77,77,.45); border-radius: 18px; padding: 8px 24px 24px; margin-top: 48px; background: linear-gradient(180deg, rgba(255,77,77,.07), transparent 60%); }
+  .app.star { border: 1px solid var(--accent); border-radius: 6px; padding: 8px 24px 24px; margin-top: 48px; background: var(--accent-bg); }
   .ah { display: flex; align-items: center; gap: 14px; margin-top: 36px; }
   .ah h2 { margin: 0; }
-  .best { margin: 16px 0 6px; } .verdict { color: #dcdce0; font-size: 17px; line-height: 1.65; }
+  .best { margin: 16px 0 6px; } .verdict { color: var(--fg-2); font-size: 17px; line-height: 1.65; }
   .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px 20px; margin: 18px 0; }
   .facts div { border-left: 2px solid var(--line); padding-left: 12px; }
   dt { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); } dd { margin: 2px 0 0; font-size: 15px; }
   .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   @media (max-width: 640px) { .pc { grid-template-columns: 1fr; } .row { grid-template-columns: 84px 1fr; } .tl b { font-size: 32px; } .tl small { font-size: 9px; } .app.star { padding: 8px 16px 20px; } }
   h3 { font-size: 17px; margin: 8px 0 6px; }
-  ul { margin: 0; padding-left: 20px; line-height: 1.6; } ul li::marker { color: #7ed6a5; } ul.cons li::marker { color: #ff4d4d; }
-  .notfor { color: #dcdce0; margin-top: 16px; }
+  ul { margin: 0; padding-left: 20px; line-height: 1.6; } ul li::marker { color: var(--tC); } ul.cons li::marker { color: var(--tS); }
+  .notfor { color: var(--fg-2); margin-top: 16px; }
   .cta { margin: 20px 0 8px; }
-  .cmp { font-size: 14px; color: var(--muted); } .cmp a { color: #c9b8ff; }
-  .prose { max-width: var(--prose); margin: 0 auto; padding: 0 20px; font-size: 18px; line-height: 1.75; color: #dcdce0; }
-  .prose :global(h2) { font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.2; margin: 56px 0 12px; color: var(--fg); letter-spacing: -0.02em; }
+  .cmp { font-size: 14px; color: var(--muted); } .cmp a { color: var(--accent); }
+  .prose { max-width: var(--prose); margin: 0 auto; padding: 0 20px; font-size: 18px; line-height: 1.75; color: var(--fg-2); }
+  .prose :global(h2) { font-size: 30px; line-height: 1.2; margin: 56px 0 12px; color: var(--fg); letter-spacing: -0.02em; }
   .prose :global(strong) { color: var(--fg); }
   .disclosure { margin-top: 48px; font-size: 15px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
   .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; }
   .related { margin-top: 40px; }
   .pill img { width: 28px; height: 28px; border-radius: 7px; }
   .tn { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; } .tn img { border-radius: 6px; }
-  .aicon { border-radius: 13px; flex: none; }
+  .aicon { border-radius: 6px; flex: none; }
   .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 0 12px; scroll-snap-type: x mandatory; }
   .shots figure { margin: 0; flex: 0 0 150px; scroll-snap-align: start; }
-  .shots img { width: 150px; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+  .shots img { width: 150px; height: auto; border-radius: 6px; border: 1px solid var(--line); }
   .qa { border-top: 1px solid var(--line); padding: 8px 0; }
   .qa h3 { font-size: 19px; color: var(--fg); margin: 12px 0 6px; }
   .qa p { margin: 0 0 12px; }

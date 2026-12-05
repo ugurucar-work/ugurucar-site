@@ -15,7 +15,7 @@ const canonical = tlUrl(Astro.url.pathname);
 const ogImage = TL_ORIGIN + image;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" class="tl">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -24,7 +24,7 @@ const ogImage = TL_ORIGIN + image;
   <link rel="canonical" href={canonical} />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
-  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="theme-color" content="#ffffff" />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
@@ -53,11 +53,26 @@ const ogImage = TL_ORIGIN + image;
   </footer>
 </body>
 </html>
+<style is:global>
+  html.tl {
+    --bg: #ffffff; --bg-2: #f5f5f3; --chip: #efefec; --fg: #111111; --fg-2: #333333; --muted: #6b6b6b; --line: #e5e5e2;
+    --accent: #ff5a1f; --accent-bg: #fff4ee; --tS: #ff5a1f; --tA: #ff8c42; --tB: #f2b705; --tC: #5fb88a;
+    color-scheme: light;
+  }
+  html.tl body { background: var(--bg); color: var(--fg); font-size: 16px; }
+  html.tl body::after { display: none; }
+  html.tl .display { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; }
+  html.tl h2, html.tl h3 { font-family: 'Inter', system-ui, sans-serif !important; letter-spacing: -0.02em; }
+  html.tl .grad-text { background: none; color: var(--accent); }
+  html.tl .btn { background: var(--accent); color: #fff; border-radius: 4px; }
+  html.tl a:hover { color: var(--accent); }
+  html.tl ::selection { background: var(--accent); color: #fff; }
+</style>
 <style>
-  .tl-header { position: sticky; top: 0; z-index: 10; background: rgba(10,10,11,.8); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .tl-header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); border-top: 3px solid var(--accent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
   .bar { display: flex; align-items: center; justify-content: space-between; height: 58px; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-size: 18px; letter-spacing: -0.02em; }
-  .chip { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-weight: 700; background: linear-gradient(135deg, #ff4d4d, #7c4dff); }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+  .chip { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-weight: 700; background: var(--accent); color: #fff; }
   nav { display: flex; gap: 18px; }
   nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
   nav a:hover { color: var(--fg); }

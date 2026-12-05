@@ -12,8 +12,8 @@ export const appCount = (l: { data: { tiers: { apps: unknown[] }[] } }) => l.dat
 export const topApp = (l: { data: { tiers: { tier: string; apps: { name: string }[] }[] } }) => l.data.tiers.find((t) => t.tier === 'S')?.apps[0]?.name;
 export const appSlug = (n: string) => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 // App icons from each app's App Store listing (public/tl/icons).
-const ICONS = new Set(['lalami', 'yousician', 'simply-sing', 'sing-sharp', 'erol-singer-s-studio', 'vocalista', 'smule', 'singeo', 'swiftscales']);
-export const iconFor = (n: string) => (ICONS.has(appSlug(n)) ? `/tl/icons/${appSlug(n)}.jpg` : undefined);
+import { existsSync } from 'node:fs';
+export const iconFor = (n: string) => (existsSync(`public/tl/icons/${appSlug(n)}.jpg`) ? `/tl/icons/${appSlug(n)}.jpg` : undefined);
 // Lalami's own screenshots, shown in its section of every list.
 export const LALAMI_SHOTS = [
   { src: '/tl/shots/lalami-today.webp', alt: 'Lalami Today screen with the daily practice plan' },
