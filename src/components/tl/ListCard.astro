@@ -1,0 +1,40 @@
+---
+import { tlHref, fmtDate, appCount, topApp } from '../../lib/tierlist';
+interface Props { list: any; size?: 'lead' | 'card' | 'row' }
+const { list, size = 'card' } = Astro.props;
+const d = list.data;
+---
+<a class={`lc ${size}`} href={tlHref(`/${list.id}/`)}>
+  <div class="art" aria-hidden="true">
+    {d.tiers.map((t: any) => (
+      <div class="r"><span class={`t t${t.tier}`}>{t.tier}</span>{t.apps.slice(0, size === 'lead' ? 4 : 3).map((a: any) => <i>{a.name}</i>)}</div>
+    ))}
+  </div>
+  <div class="txt">
+    <span class="kick">{d.category}</span>
+    <h3>{d.title}</h3>
+    {size !== 'row' && <p>{d.description}</p>}
+    <span class="meta">#1 {topApp(list)} · {appCount(list)} apps · {fmtDate(d.updatedDate)}</span>
+  </div>
+</a>
+<style>
+  .lc { display: grid; gap: 14px; text-decoration: none; color: var(--fg); }
+  .lc:hover h3 { color: #ff8a8a; }
+  .art { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg-2); }
+  .r { display: flex; align-items: center; gap: 6px; border-top: 1px solid var(--line); padding: 6px; min-width: 0; }
+  .r:first-child { border-top: 0; }
+  .t { flex: none; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: #0a0a0b; }
+  .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
+  i { font-style: normal; font-size: 12px; padding: 4px 8px; border-radius: 6px; background: #1f1f23; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kick { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--accent); }
+  h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; font-size: 22px; line-height: 1.15; margin: 4px 0 6px; transition: color .2s; }
+  p { margin: 0 0 8px; color: #b8b8bf; font-size: 15px; line-height: 1.5; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .lead h3 { font-size: clamp(30px, 4vw, 44px); line-height: 1.05; }
+  .lead p { font-size: 17px; }
+  .lead .r { padding: 10px; gap: 8px; } .lead .t { width: 40px; height: 40px; font-size: 20px; border-radius: 9px; } .lead i { font-size: 14px; padding: 7px 12px; }
+  .row { grid-template-columns: 96px 1fr; align-items: start; gap: 14px; }
+  .row .art { display: none; }
+  .row { grid-template-columns: 1fr; border-top: 1px solid var(--line); padding-top: 14px; }
+  .row h3 { font-size: 18px; }
+</style>

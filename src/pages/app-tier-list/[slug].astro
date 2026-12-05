@@ -1,12 +1,14 @@
 ---
 import TierBase from '../../layouts/TierBase.astro';
 import { getCollection, render } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref } from '../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug } from '../../lib/tierlist';
+import ListCard from '../../components/tl/ListCard.astro';
 export async function getStaticPaths() {
   const lists = await getCollection('tierlists', ({ data }) => !data.draft);
   return lists.map((l) => ({ params: { slug: l.id }, props: { list: l } }));
 }
 const { list } = Astro.props;
+const related = (await getCollection('tierlists', ({ data }) => !data.draft)).filter((l) => l.id !== list.id && l.data.category === list.data.category);
 const d = list.data;
 const { Content } = await render(list);
 const url = `${TL_ORIGIN}/${list.id}/`;
@@ -34,13 +36,14 @@ const jsonld = [
     mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: TL_NAME, item: TL_ORIGIN + '/' },
-    { '@type': 'ListItem', position: 2, name: d.title, item: url } ] },
+    { '@type': 'ListItem', position: 2, name: d.category, item: `${TL_ORIGIN}/category/${catSlug(d.category)}/` },
+    { '@type': 'ListItem', position: 3, name: d.title, item: url } ] },
 ];
 ---
 <TierBase title={d.seoTitle ?? d.title} description={d.description} jsonld={jsonld}>
   <article>
     <header class="wrap head">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href={tlHref('/')}>{TL_NAME}</a> / <span>{d.category}</span></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={tlHref('/')}>{TL_NAME}</a> / <a href={tlHref(`/category/${catSlug(d.category)}/`)}>{d.category}</a></nav>
       <h1 class="display">{d.h1}</h1>
       <p class="meta">By Uğur Uçar · <time datetime={iso(d.updatedDate)}>Last updated {fmt(d.updatedDate)}</time> · Prices checked {d.pricesChecked}</p>
       <div class="intro">{intro.map((p) => <p set:html={p} />)}</div>
@@ -106,6 +109,13 @@ const jsonld = [
       <h2 id="faq">FAQ</h2>
       {d.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}
     </section>
+
+    {related.length > 0 && (
+      <section class="wrap related" aria-labelledby="more">
+        <h2 id="more">More {d.category} tier lists</h2>
+        <div class="rgrid">{related.map((l) => <ListCard list={l} />)}</div>
+      </section>
+    )}
   </article>
 </TierBase>
 <style>
@@ -154,6 +164,8 @@ const jsonld = [
   .prose :global(h2) { font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.2; margin: 56px 0 12px; color: var(--fg); letter-spacing: -0.02em; }
   .prose :global(strong) { color: var(--fg); }
   .disclosure { margin-top: 48px; font-size: 15px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
+  .rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; }
+  .related { margin-top: 40px; }
   .qa { border-top: 1px solid var(--line); padding: 8px 0; }
   .qa h3 { font-size: 19px; color: var(--fg); margin: 12px 0 6px; }
   .qa p { margin: 0 0 12px; }

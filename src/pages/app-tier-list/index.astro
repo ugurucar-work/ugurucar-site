@@ -1,51 +1,84 @@
 ---
 import TierBase from '../../layouts/TierBase.astro';
+import ListCard from '../../components/tl/ListCard.astro';
 import { getCollection } from 'astro:content';
-import { TL_NAME, TL_ORIGIN, tlHref } from '../../lib/tierlist';
+import { TL_NAME, TL_ORIGIN, tlHref, catSlug, topApp } from '../../lib/tierlist';
 const lists = (await getCollection('tierlists', ({ data }) => !data.draft))
-  .sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf());
-const description = 'Ranked S to C tier lists of the best apps in each category, scored on the same criteria with real prices and honest pros and cons.';
+  .sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf() || Number(b.data.featured) - Number(a.data.featured));
+const lead = lists.find((l) => l.data.featured) ?? lists[0];
+const rest = lists.filter((l) => l !== lead);
+const side = rest.slice(0, 4);
+const cats = [...new Set(lists.map((l) => l.data.category))];
+const description = 'Ranked S to C tier lists of the best apps in every category: real App Store prices, honest pros and cons, and one set of criteria per list. Updated as apps change.';
+const today = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: TL_NAME, url: TL_ORIGIN + '/' },
-  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: TL_NAME, description, url: TL_ORIGIN + '/',
-    hasPart: lists.map((l) => ({ '@type': 'Article', headline: l.data.h1, url: `${TL_ORIGIN}/${l.id}/` })) },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${TL_NAME}: Ranked Guides to the Best Apps`, description, url: TL_ORIGIN + '/',
+    hasPart: lists.map((l) => ({ '@type': 'Article', headline: l.data.h1, url: `${TL_ORIGIN}/${l.id}/`, dateModified: l.data.updatedDate.toISOString().slice(0, 10) })) },
 ];
-const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <TierBase description={description} jsonld={jsonld}>
-  <section class="wrap top">
-    <p class="eyebrow">App Tier List</p>
-    <h1 class="display">The best apps, <span class="grad-text">ranked S to C.</span></h1>
-    <p class="lead">Each list scores every app on the same criteria: free tier, ads, price, features and how easy it is to start. Prices come from the App Store and are dated on every page.</p>
-  </section>
-  <section class="wrap grid">
-    {lists.map((l) => {
-      const top = l.data.tiers.find((t) => t.tier === 'S')?.apps[0];
-      const count = l.data.tiers.reduce((n, t) => n + t.apps.length, 0);
+  <div class="wrap">
+    <div class="mast">
+      <span>{today}</span>
+      <h1 class="display">The App Tier List</h1>
+      <span>{lists.length} ranked guides · {cats.length} {cats.length === 1 ? 'category' : 'categories'}</span>
+    </div>
+    <nav class="cats" aria-label="Categories">
+      <a href={tlHref('/')} class="on">Latest</a>
+      {cats.map((c) => <a href={tlHref(`/category/${catSlug(c)}/`)}>{c}</a>)}
+    </nav>
+
+    <section class="front">
+      <div class="leadcol"><ListCard list={lead} size="lead" /></div>
+      <aside class="sidecol">
+        <h2 class="sec">Latest lists</h2>
+        {side.map((l) => <ListCard list={l} size="row" />)}
+      </aside>
+    </section>
+
+    <section class="picks">
+      <h2 class="sec">Our #1 picks</h2>
+      <ol>
+        {lists.map((l) => <li><a href={tlHref(`/${l.id}/`)}><b>{topApp(l)}</b><span>{l.data.title}</span></a></li>)}
+      </ol>
+    </section>
+
+    {cats.map((c) => {
+      const inCat = lists.filter((l) => l.data.category === c);
       return (
-        <a class="card" href={tlHref(`/${l.id}/`)}>
-          <span class="cat">{l.data.category}</span>
-          <h2>{l.data.title}</h2>
-          <p>{l.data.description}</p>
-          <div class="mini">{l.data.tiers.map((t) => <span class={`t t${t.tier}`}>{t.tier}</span>)}</div>
-          <span class="meta">{count} apps{top && <> · #1 {top.name}</>} · Updated {fmt(l.data.updatedDate)}</span>
-        </a>
+        <section class="catsec">
+          <div class="sechead"><h2 class="sec">{c}</h2><a href={tlHref(`/category/${catSlug(c)}/`)}>All {c} lists →</a></div>
+          <div class="grid">{inCat.map((l) => <ListCard list={l} />)}</div>
+        </section>
       );
     })}
-  </section>
+
+    <section class="how">
+      <h2 class="sec">How we rank</h2>
+      <p>Every list scores each app on the same written criteria: free tier value, ads, price, core features and how easy it is to start. Prices are checked on the US App Store and dated on every page. When a list includes an app we built, the page says so.</p>
+    </section>
+  </div>
 </TierBase>
 <style>
-  .top { padding: 80px 20px 40px; }
-  h1 { font-size: clamp(42px, 7.5vw, 84px); margin: 10px 0 20px; }
-  .lead { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
-  .card { display: grid; gap: 10px; padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); text-decoration: none; transition: border-color .2s, transform .2s; }
-  .card:hover { border-color: #3f3f46; transform: translateY(-2px); }
-  .cat { font-size: 12px; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
-  .card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; margin: 0; letter-spacing: -0.02em; }
-  .card p { color: #c8c8ce; margin: 0; font-size: 15px; }
-  .mini { display: flex; gap: 6px; }
-  .t { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; font-weight: 700; font-size: 14px; color: #0a0a0b; }
-  .tS { background: #ff4d4d; } .tA { background: #ff9f43; } .tB { background: #ffd24d; } .tC { background: #7ed6a5; }
-  .meta { color: var(--muted); font-size: 13px; }
+  .mast { text-align: center; border-bottom: 3px double var(--line); padding: 36px 0 18px; display: grid; gap: 6px; }
+  .mast span { font-size: 12px; text-transform: uppercase; letter-spacing: .16em; color: var(--muted); }
+  .mast h1 { font-size: clamp(44px, 9vw, 104px); margin: 0; line-height: 1; }
+  .cats { display: flex; gap: 22px; overflow-x: auto; border-bottom: 1px solid var(--line); padding: 12px 0; white-space: nowrap; }
+  .cats a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+  .cats a.on, .cats a:hover { color: var(--fg); }
+  .sec { font-family: 'Space Grotesk', sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .16em; color: var(--muted); margin: 0 0 14px; }
+  .front { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+  .sidecol { display: grid; align-content: start; gap: 4px; border-left: 1px solid var(--line); padding-left: 28px; }
+  @media (max-width: 860px) { .front { grid-template-columns: 1fr; } .sidecol { border-left: 0; padding-left: 0; } }
+  .picks { padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .picks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; counter-reset: p; }
+  .picks li a { display: grid; gap: 2px; text-decoration: none; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); }
+  .picks b { font-size: 17px; } .picks span { font-size: 13px; color: var(--muted); }
+  .picks li a:hover { border-color: #52525b; }
+  .catsec { padding: 32px 0; border-bottom: 1px solid var(--line); }
+  .sechead { display: flex; justify-content: space-between; align-items: baseline; }
+  .sechead a { font-size: 14px; color: var(--muted); text-decoration: none; } .sechead a:hover { color: var(--fg); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px 28px; }
+  .how { padding: 32px 0 0; max-width: 760px; } .how p { color: #c8c8ce; margin: 0; }
 </style>

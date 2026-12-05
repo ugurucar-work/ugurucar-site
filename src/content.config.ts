@@ -50,6 +50,7 @@ const tierlists = defineCollection({
     disclosure: z.string().optional(),
     tiers: z.array(z.object({ tier: z.enum(['S', 'A', 'B', 'C']), label: z.string(), apps: z.array(app) })),
     faq: z.array(z.object({ q: z.string(), a: z.string() })),
+    featured: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
 });
