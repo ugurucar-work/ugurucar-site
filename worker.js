@@ -4,7 +4,7 @@
 const TL_HOST = 'appreview.ugurucar.work';
 const TL_DIR = '/app-tier-list';
 // Shared build files the tier-list pages load from the root.
-const SHARED = /^\/(_astro\/|og\/|favicon|apple-touch-icon|icon-|site\.webmanifest)/;
+const SHARED = /^\/(_astro\/|og\/|tl\/|favicon|apple-touch-icon|icon-|site\.webmanifest)/;
 
 export default {
   async fetch(request, env) {
